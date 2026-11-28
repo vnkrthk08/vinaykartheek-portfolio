@@ -1622,60 +1622,57 @@ button, input, textarea {
   left: 50%;
   transform: translateX(-50%);
   z-index: 10000;
-  background: #111111;
-  border: 1.5px solid rgba(255, 255, 255, 0.12);
-  border-radius: var(--radius-full);
-  padding: 4px 5px 4px 18px;
+  background: linear-gradient(180deg, #0a0a0a 0%, #232323 100%);
+  border: 0;
+  border-radius: 100px;
+  padding: 5px 5px 5px 18px;
   display: flex;
   align-items: center;
-  gap: 20px;
-  box-shadow: var(--shadow-dock);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  gap: 28px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+  transition: transform 300ms ease, background-color 300ms ease;
 }
 
 .dock-home-icon {
-  width: 20px;
-  height: 20px;
-  color: #ffffff;
+  width: 24px;
+  height: 24px;
+  color: #eaeaea;
   display: grid;
   place-items: center;
-  opacity: 0.95;
-  transition: opacity 0.2s, transform 0.2s;
+  transition: color 0.2s ease;
 }
 
 .dock-home-icon:hover {
-  opacity: 1;
-  transform: scale(1.1);
+  color: #e27500;
 }
 
 .dock-links {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 26px;
 }
 
 .dock-link {
   font-family: var(--font-body);
-  font-size: 14.5px;
+  font-size: 15px;
   font-weight: 500;
-  color: #ffffff;
-  letter-spacing: -0.01em;
-  transition: color 0.2s ease, opacity 0.2s;
+  color: #eaeaea;
+  letter-spacing: -0.02em;
+  transition: color 0.2s ease;
   white-space: nowrap;
 }
 
 .dock-link:hover, .dock-link.active {
-  color: #ffffff;
-  font-weight: 600;
+  color: #e27500;
 }
 
-/* Nikola's Sliding Text Hover CTA Pill */
+/* Nikola's Exact text_slide_down CTA Pill (orange -> light grey, text slides down) */
 .dock-cta-btn {
-  background: var(--accent);
-  border-radius: var(--radius-full);
-  padding: 10px 22px;
+  position: relative;
+  background-image: linear-gradient(160deg, #e27500 0%, #e27500 100%);
+  border-radius: 50px;
+  padding: 10px 18px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1684,46 +1681,64 @@ button, input, textarea {
   overflow: hidden;
   height: 42px;
   box-sizing: border-box;
-  transition: background 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s ease;
+  transition: color 0.2s ease, background-image 0.2s ease, background-color 0.2s ease;
 }
 
-.dock-cta-btn:hover {
-  background: var(--accent-hover);
-  transform: scale(1.02);
+.dock-cta-btn:hover,
+.dock-cta-btn.in-contact {
+  background-image: linear-gradient(160deg, #d3d3d3 0%, #eaeaea 100%);
 }
 
 .dock-cta-slider {
-  display: flex;
-  flex-direction: column;
-  height: 20px;
-  overflow: hidden;
+  display: grid;
+  place-items: center;
   position: relative;
+  overflow: hidden;
+  height: 22px;
 }
 
 .dock-cta-slider span {
+  grid-area: 1 / 1;
   display: block;
-  height: 20px;
-  line-height: 20px;
+  height: 22px;
+  line-height: 22px;
   font-family: var(--font-body);
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
   color: #ffffff;
   white-space: nowrap;
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: color 0.2s ease,
+              opacity 0.4s cubic-bezier(0.21, 0.6, 0.35, 1),
+              transform 0.4s cubic-bezier(0.21, 0.6, 0.35, 1);
 }
 
-/* Hover flip: slides "Contact me" up and reveals "Hello, it's me" */
-.dock-cta-btn:hover .dock-cta-slider span,
-.dock-cta-btn.in-contact .dock-cta-slider span {
-  transform: translateY(-20px);
+/* Default text ("Contact me") */
+.dock-cta-slider span:first-child {
+  opacity: 1;
+  transform: translateY(0%);
 }
 
-.dock-cta-btn.in-contact {
-  background: #ffffff;
+/* Hover text ("Hello, it's me") starts above */
+.dock-cta-slider span:last-child {
+  opacity: 0;
+  transform: translateY(-90%);
+  color: #333333;
 }
 
-.dock-cta-btn.in-contact .dock-cta-slider span {
-  color: #111111;
+/* On hover: "Contact me" slides DOWN out, "Hello, it's me" slides DOWN in */
+.dock-cta-btn:hover .dock-cta-slider span:first-child,
+.dock-cta-btn.in-contact .dock-cta-slider span:first-child {
+  opacity: 0;
+  transform: translateY(90%);
+  color: #333333;
+}
+
+.dock-cta-btn:hover .dock-cta-slider span:last-child,
+.dock-cta-btn.in-contact .dock-cta-slider span:last-child {
+  opacity: 1;
+  transform: translateY(0%);
+  color: #333333;
 }
 
 /* Back to Top floating button */
