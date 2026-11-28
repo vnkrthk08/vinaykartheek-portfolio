@@ -182,7 +182,7 @@
             <span class="status-dot-green"></span>
             <div>
               <div class="ai-header-title">Vinay's Project AI Assistant</div>
-              <div class="ai-header-sub">KURAL–AVA · MentiScope · Haat · LeaveFlow · Retinal Research · Bike Forecast · Churn</div>
+              <div class="ai-header-sub">KURAL–AVA · MentiScope · Haat · Smart Hall Booking · Retinal Research · Bike Forecast · Churn</div>
             </div>
           </div>
           <button class="ai-clear-btn" id="aiClearBtn">Reset chat</button>
@@ -192,14 +192,14 @@
           <button class="ai-chip" data-q="Why does KURAL use a deterministic FSM instead of letting the LLM control conversations?">KURAL–AVA FSM vs LLM</button>
           <button class="ai-chip" data-q="What was your technical contribution to MentiScope?">MentiScope contribution</button>
           <button class="ai-chip" data-q="What AI capabilities are implemented in Haat?">Haat AI services</button>
-          <button class="ai-chip" data-q="Why use Camunda in LeaveFlow instead of implementing everything in Java?">LeaveFlow + Camunda</button>
+          <button class="ai-chip" data-q="How does Smart Hall Booking prevent double-booking or scheduling conflicts?">Smart Hall conflict check</button>
           <button class="ai-chip" data-q="What is the difference between the two Retinal Vessel Research studies?">Retinal Research studies</button>
           <button class="ai-chip" data-q="Which model performed better in Customer Churn Prediction?">Churn RF vs XGBoost</button>
         </div>
 
         <div class="ai-chat-messages" id="aiChatMessages" aria-live="polite">
           <div class="ai-msg bot">
-            Hi! Ask me about any of Vinay's <strong>7 featured projects</strong> (architecture, verified metrics, caveats, or interview questions) or his <strong>9 secondary projects</strong>.
+            Hi! Ask me about any of Vinay's <strong>7 featured projects</strong> (architecture, verified metrics, caveats, or interview questions) or his <strong>10 secondary projects</strong>.
           </div>
         </div>
 
@@ -346,33 +346,33 @@
         ]
       },
       {
-        id: 'leaveflow',
+        id: 'smart-hall-booking',
         num: '04',
         filter: 'fullstack',
-        name: 'LeaveFlow – Workflow-Based Leave Management System',
-        categories: ['Full-Stack Web', 'Workflow Automation'],
-        yearStatus: '2026 · Built and Verified MVP',
-        hook: 'Automates employee leave requests and managerial approvals through BPMN workflows.',
-        summary: 'A full-stack employee leave management system supporting leave applications, request tracking, and manager approvals. Integrates Spring Boot REST APIs with Camunda workflows, database persistence, and a React-based interface.',
-        problem: 'Manual leave approval processes require structured request management, balance validation, manager decisions, and consistent status updates.',
+        name: 'SRMIST Smart Hall Booking System (SmartHallBookingApp)',
+        categories: ['Full-Stack Web', 'Potential In-House Project'],
+        yearStatus: '2026 · Potential In-House Project (Under University Review)',
+        hook: 'Automates campus hall and classroom reservations with SQL overlap detection, equipment tracking, and role-based approvals.',
+        summary: 'Full-stack React, Express, and MySQL booking platform featuring time-interval conflict detection, alternative slot/venue suggestions, multi-tier role approvals (Student, Faculty, HOD, Reviewer, Manager, Observer), and Socket.IO real-time updates.',
+        problem: 'Campus hall and classroom reservations face double-booking risks, VIP-venue access control gaps, untracked equipment stock, and manual approval bottlenecks between students, faculty, and department heads.',
         architecture: [
-          'React, Vite, and TypeScript frontend paired with a Java 21 and Spring Boot backend using Spring Data JPA.',
-          'Camunda 8.9 executes BPMN workflows with validate-leave and finalize-leave service-task workers and manager approval via a Camunda user task.',
-          'H2 local database, PostgreSQL Docker configuration, and Nginx + Docker Compose deployment setup.'
+          'Frontend: React 19 + Vite (react-router-dom v7, socket.io-client) with ProtectedRoute and AdminRoute guards across LoginPage, DashboardPage, InchargeDashboard, VenuesPage, BookingsPage, ApprovalsPage, LiveMonitor, FeedbackPage, and AdminAccountsPage (with optional Supabase auth state sync).',
+          'Backend & RBAC: Node.js + Express 5 REST API (/api/auth, /api/venues, /api/bookings, /api/activity, /api/health) using JWT, bcryptjs, and restrictTo middleware across 8 schema roles — blocking students from VIP venues (HTTP 403) and restricting Observer to read-only admin views.',
+          'Database & Conflict Engine: MySQL (mysql2) auto-provisioned via server/setupDatabase.js across normalized tables (Users, Venues, Classrooms, Halls, Equipment, Bookings, Booking_Equipment_Requests, Notifications, Approval_History). Checks SQL time-interval overlaps (Start_Time < stop_time AND Stop_Time > start_time, HTTP 409), suggests up to 3 free venues or 3 free dates over 14 days (/api/bookings/alternatives), tracks per-date equipment stock, and broadcasts live events via Socket.IO. No AI/automation agents are built.'
         ],
         metrics: [
-          '18 backend JUnit tests passed; frontend TypeScript checks and production builds passed with 0 errors.',
-          'All 7 documented end-to-end scenarios verified against local Camunda and Spring Boot services on Windows 11.',
-          'Public production deployment: Not specified.'
+          'Implemented full-stack codebase; Individual Contribution vs Team Scope: Not specified.',
+          'Verified Impact / Metrics & local runtime/build/test verification in this session: Not specified (not executed here, and server/package.json has no test script configured).',
+          'Live/Demo URL: Not specified (.env.example configures local dev ports only; no deployed URL found).'
         ],
-        stack: ['Java 21', 'Spring Boot', 'React', 'TypeScript', 'Camunda 8.9', 'PostgreSQL / H2'],
+        stack: ['React', 'Vite', 'Node.js', 'Express', 'MySQL', 'Socket.IO'],
         links: [
-          { label: 'GitHub – LeaveFlow', url: 'https://github.com/vnkrthk08/LeaveFlow' }
+          { label: 'GitHub – SmartHallBookingApp_V3', url: 'https://github.com/vnkrthk08/SmartHallBookingApp_V3' }
         ],
         qa: [
-          { q: 'How does a leave request move through the application?', a: 'An employee submits a request through the React interface. Spring Boot validates and persists it, while Camunda manages the approval workflow. Once the manager approves or rejects the request, the finalization worker updates its status.' },
-          { q: 'Why use Camunda instead of implementing the entire workflow in Java?', a: 'Camunda provides explicit process execution, user tasks, service tasks, and workflow monitoring. This separates business-process orchestration from the application\'s REST and persistence responsibilities.' },
-          { q: 'How did you validate LeaveFlow?', a: 'The documented verification includes 18 backend JUnit tests, successful frontend builds, and seven end-to-end scenarios. The workflows were checked against live local Camunda and Spring Boot services.' }
+          { q: 'How does Smart Hall Booking prevent double-booking or scheduling conflicts?', a: 'Before inserting a booking, createBooking queries MySQL for any Confirmed or Pending booking on the same V_ID and Book_Date where Start_Time < stop_time AND Stop_Time > start_time, returning HTTP 409 with the conflicting booking\'s details if found. The same overlap check runs during approveBooking when an admin reallocates a special-request booking to a specific venue, and /api/bookings/alternatives suggests up to 3 free venues or 3 upcoming free dates within 14 days.' },
+          { q: 'How are user roles, approvals, and data persistence structured?', a: 'Users authenticate with JWTs validated against the MySQL Users table on every protected request, and restrictTo middleware enforces role permissions (e.g., only Manager, HOD, and Reviewer can approve/reject, Manager resets equipment stock, and Observer is read-only). Core entities are persisted across normalized MySQL tables (Venues with Halls/Classrooms subtypes, Bookings, Booking_Equipment_Requests, Approval_History, Notifications, and Feedback).' },
+          { q: 'What was the hardest engineering challenge or edge case solved, and how was it verified?', a: 'Key edge cases handled in bookingController.js include blocking Student accounts from Is_VIP venues, skipping conflict checks for the special-request placeholder venue (V_ID === 14) until an admin allocates a real venue at approval time, and computing per-date Available_Stock by subtracting Pending/Approved allocations for that specific Book_Date. Automated test counts or live verification runs for these paths are Not specified in this session.' }
         ]
       },
       {
@@ -485,6 +485,7 @@
     ];
 
     var SECONDARY_PROJECTS = [
+      { title: 'LeaveFlow – Workflow-Based Leave Management System', category: 'Workflow Automation', year: '2026', desc: 'Full-stack employee leave management integrating Spring Boot REST APIs with Camunda 8.9 BPMN workflows and React.', stack: ['Java 21', 'Spring Boot', 'React', 'TypeScript', 'Camunda 8.9'], url: 'https://github.com/vnkrthk08/LeaveFlow' },
       { title: 'PDA Studio – Interactive Automata Simulator', category: 'Educational Software', year: '2026', desc: 'Browser-based PDA and grammar-to-PDA simulator with step execution and trace visualization.', stack: ['HTML', 'CSS', 'JavaScript', 'SVG'], url: 'https://github.com/vnkrthk08/FLA-CHART' },
       { title: 'Stop Sign Image Classifier', category: 'Computer Vision', year: '2025', desc: 'Binary stop-sign classification using transfer learning with ResNet-18 and PyTorch.', stack: ['Python', 'PyTorch', 'Torchvision', 'OpenCV'], url: 'https://github.com/vnkrthk08/Stop-Sign-Recognition-ML' },
       { title: 'Employee Salary Prediction', category: 'Machine Learning', year: '2025', desc: 'Streamlit application using a trained Random Forest model for salary estimation.', stack: ['Python', 'Streamlit', 'scikit-learn', 'Pandas', 'NumPy'], url: 'https://github.com/vnkrthk08/salary_predector_app' },
@@ -664,11 +665,11 @@
         return '<strong>' + h.name + ':</strong> ' + h.qa[0].a + ' (' + h.metrics[0] + ')';
       }
 
-      if (text.includes('leaveflow') || text.includes('leave') || text.includes('camunda') || text.includes('bpmn') || text.includes('spring')) {
-        var lf = FEATURED_PROJECTS[3];
-        if (text.includes('camunda') || text.includes('why')) return '<strong>Why Camunda in LeaveFlow:</strong> ' + lf.qa[1].a;
-        if (text.includes('validat') || text.includes('test') || text.includes('junit')) return '<strong>LeaveFlow Verification:</strong> ' + lf.qa[2].a;
-        return '<strong>' + lf.name + ':</strong> ' + lf.qa[0].a;
+      if (text.includes('hall') || text.includes('booking') || text.includes('venue') || text.includes('vip') || text.includes('socket') || text.includes('mysql') || text.includes('rbac') || text.includes('double-booking') || text.includes('conflict')) {
+        var sh = FEATURED_PROJECTS[3];
+        if (text.includes('role') || text.includes('rbac') || text.includes('jwt') || text.includes('schema') || text.includes('mysql') || text.includes('approval')) return '<strong>Smart Hall RBAC &amp; Persistence:</strong> ' + sh.qa[1].a;
+        if (text.includes('challenge') || text.includes('edge') || text.includes('vip') || text.includes('stock') || text.includes('14')) return '<strong>Smart Hall Edge Cases:</strong> ' + sh.qa[2].a;
+        return '<strong>' + sh.name + '</strong> (' + sh.yearStatus + '): ' + sh.qa[0].a;
       }
 
       if (text.includes('retinal') || text.includes('vessel') || text.includes('vascular') || text.includes('hrf') || text.includes('chase') || text.includes('dice') || text.includes('graph')) {
