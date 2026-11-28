@@ -959,20 +959,26 @@
           <h3 style="font-family:var(--font-heading); font-size:24px; font-weight:700; margin-bottom:28px;">
             Let's Build Something High-Impact
           </h3>
-          <form class="contact-form" id="contactForm" onsubmit="event.preventDefault(); showToast('Message sent! I will respond within 24 hours.');">
+          <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+            <!-- PASTE YOUR WEB3FORMS ACCESS KEY BELOW -->
+            <input type="hidden" name="access_key" id="web3formsKey" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+            <input type="hidden" name="subject" value="New Portfolio Inquiry — Vinay Kartheek" />
+            <input type="hidden" name="from_name" value="Vinay Kartheek Portfolio" />
+            <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+
             <div class="form-group">
               <label class="form-label">Your Full Name *</label>
-              <input type="text" class="form-input" required placeholder="Jane Doe" />
+              <input type="text" name="name" class="form-input" required placeholder="Jane Doe" />
             </div>
 
             <div class="form-group">
               <label class="form-label">Your Role / Company *</label>
-              <input type="text" class="form-input" required placeholder="Engineering Manager @ TechCorp" />
+              <input type="text" name="role" class="form-input" required placeholder="Engineering Manager @ TechCorp" />
             </div>
 
             <div class="form-group">
               <label class="form-label">Your E-mail Address *</label>
-              <input type="email" class="form-input" required placeholder="jane@company.com" />
+              <input type="email" name="email" class="form-input" required placeholder="jane@company.com" />
             </div>
 
             <div class="form-group">
@@ -991,14 +997,59 @@
 
             <div class="form-group">
               <label class="form-label">More info *</label>
-              <textarea class="form-textarea" rows="3" required placeholder="Tell me about the role, technical stack, or project scope..."></textarea>
+              <textarea name="message" class="form-textarea" rows="3" required placeholder="Tell me about the role, technical stack, or project scope..."></textarea>
             </div>
 
-            <button type="submit" class="pill-btn-dark" style="align-self:flex-start; margin-top:12px;">
-              <span>Send Message</span>
+            <button type="submit" class="pill-btn-dark" id="contactSubmitBtn" style="align-self:flex-start; margin-top:12px;">
+              <span id="contactSubmitText">Send Message</span>
               <span>→</span>
             </button>
           </form>
+
+          <script>
+            (function() {
+              var form = document.getElementById('contactForm');
+              var btn = document.getElementById('contactSubmitBtn');
+              var btnText = document.getElementById('contactSubmitText');
+              if (!form || !btn || !btnText) return;
+
+              form.addEventListener('submit', async function(e) {
+                e.preventDefault();
+                var keyEl = document.getElementById('web3formsKey');
+                if (!keyEl || !keyEl.value || keyEl.value === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+                  if (window.showToast) showToast('Add your Web3Forms access_key in index.html first.');
+                  return;
+                }
+
+                btn.disabled = true;
+                btnText.textContent = 'Sending...';
+
+                try {
+                  var formData = new FormData(form);
+                  var senderEmail = formData.get('email');
+                  if (senderEmail) formData.set('replyto', senderEmail);
+
+                  var res = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    body: formData
+                  });
+                  var data = await res.json();
+
+                  if (res.ok && data.success) {
+                    form.reset();
+                    if (window.showToast) showToast('Message sent! I will respond within 24 hours.');
+                  } else {
+                    if (window.showToast) showToast(data.message || 'Could not send message. Please email directly.');
+                  }
+                } catch (err) {
+                  if (window.showToast) showToast('Network error. Please email vinaykartheek.bathala@gmail.com.');
+                } finally {
+                  btn.disabled = false;
+                  btnText.textContent = 'Send Message';
+                }
+              });
+            })();
+          </script>
         </div>
 
         <div class="contact-card-right">
@@ -1077,6 +1128,14 @@
         </a>
       </div>
 
+      <!-- Real-Time Unique Visitor Counter Pill -->
+      <div style="margin-top:20px; display:flex; justify-content:center;">
+        <div class="hero-subline-pill" id="visitorCounterPill" style="display:inline-flex; align-items:center; gap:8px;">
+          <span class="status-dot-green" style="width:7px; height:7px;"></span>
+          <span>Unique Visitors · <strong id="visitorCountVal" style="color:var(--text-dark); font-weight:600;">—</strong></span>
+        </div>
+      </div>
+
     </div>
 
     <!-- Bottom Copyright Bar Matching Nikola Radeski Screenshot -->
@@ -1137,6 +1196,27 @@
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
 
   <script src="main.js?v=11"></script>
+  <script>
+    (function() {
+      var valEl = document.getElementById('visitorCountVal');
+      if (!valEl) return;
+      var STORAGE_KEY = 'vk_unique_visit_v1';
+      var alreadyCounted = localStorage.getItem(STORAGE_KEY) === '1';
+      var endpoint = alreadyCounted
+        ? 'https://abacus.jasoncameron.dev/get/vinaykartheek-portfolio/unique-visits'
+        : 'https://abacus.jasoncameron.dev/hit/vinaykartheek-portfolio/unique-visits';
+
+      fetch(endpoint)
+        .then(function(res) { return res.ok ? res.json() : null; })
+        .then(function(data) {
+          if (data && typeof data.value === 'number') {
+            if (!alreadyCounted) localStorage.setItem(STORAGE_KEY, '1');
+            valEl.textContent = data.value.toLocaleString();
+          }
+        })
+        .catch(function() { /* leave fallback dash if offline */ });
+    })();
+  </script>
 </body>
 
 </html>
