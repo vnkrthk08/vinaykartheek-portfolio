@@ -131,11 +131,61 @@
       </p>
 
       <div class="projects-filter-bar" role="tablist" aria-label="Filter projects by domain">
-        <button class="pf-btn active" data-filter="all">All Projects (6)</button>
+        <button class="pf-btn active" data-filter="all">All Projects (7)</button>
         <button class="pf-btn" data-filter="agentic">Agentic AI &amp; Full-Stack</button>
         <button class="pf-btn" data-filter="research">Cognitive &amp; Biomedical Research</button>
         <button class="pf-btn" data-filter="ml-vision">ML &amp; Computer Vision</button>
       </div>
+      <!-- 07: Hourly Bike Demand Forecasting -->
+      <article id="bike-demand" class="case-study-card" data-category="ml-vision">
+        <div class="project-mockup-frame">
+          <div class="pmf-window-bar">
+            <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
+            <span class="pmf-url-pill">bike-demand // xgboost-ts</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#22c55e;">● -64.4% MAE</span>
+          </div>
+          <div class="pmf-body">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <span class="pmf-badge">TIME SERIES ML</span>
+              <span class="pmf-metric">XGBoost · <span>MAE 28.64</span></span>
+            </div>
+            <div class="pmf-hero-title">Bike Demand</div>
+            <div class="pmf-interactive-ui">
+              <div style="color:#38bdf8; margin-bottom:4px;">&gt; SPLIT: <span style="color:#cbd5e1;">80/20 Chronological (17,379 hrs)</span></div>
+              <div style="color:#34d399;">&gt; XGBOOST: <span style="color:#f8fafc;">MAE 28.64 · RMSE 45.69</span></div>
+              <div style="color:#fbbf24; margin-top:4px;">✓ ADF Stationary (-47.25, p=0.00) · Leak-Free Lags</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cs-meta-row">
+            <span class="proj-cat">07 · Time Series ML</span>
+            <span class="proj-year">2026 · Prototype</span>
+          </div>
+          <h2 class="cs-title">Hourly Bike Demand Forecasting</h2>
+          <div class="cs-breakdown">
+            <p class="cs-point"><strong>Problem:</strong> Bike-sharing systems experience sharp hourly and seasonal demand swings driven by commuter schedules and weather, making naive daily-repeat forecasts inaccurate while random train/test splits cause look-ahead bias.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Python pipeline (<code>run_forecasting.py</code> &amp; <code>bike_demand_forecasting.ipynb</code>) ingests 17,379 UCI hourly records, runs EDA, ACF/PACF, additive decomposition, 3-sigma anomaly detection, and ADF testing, and engineers shifted <code>lag_1h</code>, <code>lag_24h</code>, and <code>rolling_mean_3h</code> features on a strict 80/20 chronological split.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> On 3,471 chronological test hours, <strong>XGBRegressor</strong> achieved <strong>MAE 28.64 / RMSE 45.69</strong> (<strong>64.4% MAE reduction</strong> vs. <code>lag_24h</code> baseline MAE 80.55 and Ridge MAE 63.44); ADF Statistic <strong>-47.2542</strong> (p = 0.00).</p>
+          </div>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">Python</span>
+            <span class="proj-tag-item">Pandas</span>
+            <span class="proj-tag-item">Scikit-learn</span>
+            <span class="proj-tag-item">XGBoost</span>
+            <span class="proj-tag-item">Statsmodels</span>
+            <span class="proj-tag-item">Jupyter</span>
+          </div>
+          <div class="cs-actions">
+            <button class="cs-ask-ai-btn" data-question="How did you prevent data leakage in Hourly Bike Demand Forecasting?">Ask AI about Bike Forecasting →</button>
+            <a href="https://github.com/vnkrthk08/bike-sharing-demand-forecast" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
+              <span>View on GitHub</span><span>↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
     </div>
   </section>
 
@@ -439,6 +489,56 @@
         </div>
       </article>
 
+      <!-- 07: Hourly Bike Demand Forecasting -->
+      <article id="bike-demand" class="case-study-card" data-category="ml-vision">
+        <div class="project-mockup-frame">
+          <div class="pmf-window-bar">
+            <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
+            <span class="pmf-url-pill">bike-demand // xgboost-ts</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#22c55e;">● -64.4% MAE</span>
+          </div>
+          <div class="pmf-body">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <span class="pmf-badge">TIME SERIES ML</span>
+              <span class="pmf-metric">XGBoost · <span>MAE 28.64</span></span>
+            </div>
+            <div class="pmf-hero-title">Bike Demand</div>
+            <div class="pmf-interactive-ui">
+              <div style="color:#38bdf8; margin-bottom:4px;">&gt; SPLIT: <span style="color:#cbd5e1;">80/20 Chronological (17,379 hrs)</span></div>
+              <div style="color:#34d399;">&gt; XGBOOST: <span style="color:#f8fafc;">MAE 28.64 · RMSE 45.69</span></div>
+              <div style="color:#fbbf24; margin-top:4px;">✓ ADF Stationary (-47.25, p=0.00) · Leak-Free Lags</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cs-meta-row">
+            <span class="proj-cat">07 · Time Series ML</span>
+            <span class="proj-year">2026 · Prototype</span>
+          </div>
+          <h2 class="cs-title">Hourly Bike Demand Forecasting</h2>
+          <div class="cs-breakdown">
+            <p class="cs-point"><strong>Problem:</strong> Bike-sharing systems experience sharp hourly and seasonal demand swings driven by commuter schedules and weather, making naive daily-repeat forecasts inaccurate while random train/test splits cause look-ahead bias.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Python pipeline (<code>run_forecasting.py</code> &amp; <code>bike_demand_forecasting.ipynb</code>) ingests 17,379 UCI hourly records, runs EDA, ACF/PACF, additive decomposition, 3-sigma anomaly detection, and ADF testing, and engineers shifted <code>lag_1h</code>, <code>lag_24h</code>, and <code>rolling_mean_3h</code> features on a strict 80/20 chronological split.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> On 3,471 chronological test hours, <strong>XGBRegressor</strong> achieved <strong>MAE 28.64 / RMSE 45.69</strong> (<strong>64.4% MAE reduction</strong> vs. <code>lag_24h</code> baseline MAE 80.55 and Ridge MAE 63.44); ADF Statistic <strong>-47.2542</strong> (p = 0.00).</p>
+          </div>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">Python</span>
+            <span class="proj-tag-item">Pandas</span>
+            <span class="proj-tag-item">Scikit-learn</span>
+            <span class="proj-tag-item">XGBoost</span>
+            <span class="proj-tag-item">Statsmodels</span>
+            <span class="proj-tag-item">Jupyter</span>
+          </div>
+          <div class="cs-actions">
+            <button class="cs-ask-ai-btn" data-question="How did you prevent data leakage in Hourly Bike Demand Forecasting?">Ask AI about Bike Forecasting →</button>
+            <a href="https://github.com/vnkrthk08/bike-sharing-demand-forecast" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
+              <span>View on GitHub</span><span>↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
     </div>
   </section>
 
@@ -501,6 +601,56 @@
           </div>
         </div>
       </div>
+      <!-- 07: Hourly Bike Demand Forecasting -->
+      <article id="bike-demand" class="case-study-card" data-category="ml-vision">
+        <div class="project-mockup-frame">
+          <div class="pmf-window-bar">
+            <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
+            <span class="pmf-url-pill">bike-demand // xgboost-ts</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#22c55e;">● -64.4% MAE</span>
+          </div>
+          <div class="pmf-body">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <span class="pmf-badge">TIME SERIES ML</span>
+              <span class="pmf-metric">XGBoost · <span>MAE 28.64</span></span>
+            </div>
+            <div class="pmf-hero-title">Bike Demand</div>
+            <div class="pmf-interactive-ui">
+              <div style="color:#38bdf8; margin-bottom:4px;">&gt; SPLIT: <span style="color:#cbd5e1;">80/20 Chronological (17,379 hrs)</span></div>
+              <div style="color:#34d399;">&gt; XGBOOST: <span style="color:#f8fafc;">MAE 28.64 · RMSE 45.69</span></div>
+              <div style="color:#fbbf24; margin-top:4px;">✓ ADF Stationary (-47.25, p=0.00) · Leak-Free Lags</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cs-meta-row">
+            <span class="proj-cat">07 · Time Series ML</span>
+            <span class="proj-year">2026 · Prototype</span>
+          </div>
+          <h2 class="cs-title">Hourly Bike Demand Forecasting</h2>
+          <div class="cs-breakdown">
+            <p class="cs-point"><strong>Problem:</strong> Bike-sharing systems experience sharp hourly and seasonal demand swings driven by commuter schedules and weather, making naive daily-repeat forecasts inaccurate while random train/test splits cause look-ahead bias.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Python pipeline (<code>run_forecasting.py</code> &amp; <code>bike_demand_forecasting.ipynb</code>) ingests 17,379 UCI hourly records, runs EDA, ACF/PACF, additive decomposition, 3-sigma anomaly detection, and ADF testing, and engineers shifted <code>lag_1h</code>, <code>lag_24h</code>, and <code>rolling_mean_3h</code> features on a strict 80/20 chronological split.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> On 3,471 chronological test hours, <strong>XGBRegressor</strong> achieved <strong>MAE 28.64 / RMSE 45.69</strong> (<strong>64.4% MAE reduction</strong> vs. <code>lag_24h</code> baseline MAE 80.55 and Ridge MAE 63.44); ADF Statistic <strong>-47.2542</strong> (p = 0.00).</p>
+          </div>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">Python</span>
+            <span class="proj-tag-item">Pandas</span>
+            <span class="proj-tag-item">Scikit-learn</span>
+            <span class="proj-tag-item">XGBoost</span>
+            <span class="proj-tag-item">Statsmodels</span>
+            <span class="proj-tag-item">Jupyter</span>
+          </div>
+          <div class="cs-actions">
+            <button class="cs-ask-ai-btn" data-question="How did you prevent data leakage in Hourly Bike Demand Forecasting?">Ask AI about Bike Forecasting →</button>
+            <a href="https://github.com/vnkrthk08/bike-sharing-demand-forecast" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
+              <span>View on GitHub</span><span>↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
     </div>
   </section>
 
@@ -547,6 +697,56 @@
           </button>
         </form>
       </div>
+      <!-- 07: Hourly Bike Demand Forecasting -->
+      <article id="bike-demand" class="case-study-card" data-category="ml-vision">
+        <div class="project-mockup-frame">
+          <div class="pmf-window-bar">
+            <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
+            <span class="pmf-url-pill">bike-demand // xgboost-ts</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#22c55e;">● -64.4% MAE</span>
+          </div>
+          <div class="pmf-body">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <span class="pmf-badge">TIME SERIES ML</span>
+              <span class="pmf-metric">XGBoost · <span>MAE 28.64</span></span>
+            </div>
+            <div class="pmf-hero-title">Bike Demand</div>
+            <div class="pmf-interactive-ui">
+              <div style="color:#38bdf8; margin-bottom:4px;">&gt; SPLIT: <span style="color:#cbd5e1;">80/20 Chronological (17,379 hrs)</span></div>
+              <div style="color:#34d399;">&gt; XGBOOST: <span style="color:#f8fafc;">MAE 28.64 · RMSE 45.69</span></div>
+              <div style="color:#fbbf24; margin-top:4px;">✓ ADF Stationary (-47.25, p=0.00) · Leak-Free Lags</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cs-meta-row">
+            <span class="proj-cat">07 · Time Series ML</span>
+            <span class="proj-year">2026 · Prototype</span>
+          </div>
+          <h2 class="cs-title">Hourly Bike Demand Forecasting</h2>
+          <div class="cs-breakdown">
+            <p class="cs-point"><strong>Problem:</strong> Bike-sharing systems experience sharp hourly and seasonal demand swings driven by commuter schedules and weather, making naive daily-repeat forecasts inaccurate while random train/test splits cause look-ahead bias.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Python pipeline (<code>run_forecasting.py</code> &amp; <code>bike_demand_forecasting.ipynb</code>) ingests 17,379 UCI hourly records, runs EDA, ACF/PACF, additive decomposition, 3-sigma anomaly detection, and ADF testing, and engineers shifted <code>lag_1h</code>, <code>lag_24h</code>, and <code>rolling_mean_3h</code> features on a strict 80/20 chronological split.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> On 3,471 chronological test hours, <strong>XGBRegressor</strong> achieved <strong>MAE 28.64 / RMSE 45.69</strong> (<strong>64.4% MAE reduction</strong> vs. <code>lag_24h</code> baseline MAE 80.55 and Ridge MAE 63.44); ADF Statistic <strong>-47.2542</strong> (p = 0.00).</p>
+          </div>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">Python</span>
+            <span class="proj-tag-item">Pandas</span>
+            <span class="proj-tag-item">Scikit-learn</span>
+            <span class="proj-tag-item">XGBoost</span>
+            <span class="proj-tag-item">Statsmodels</span>
+            <span class="proj-tag-item">Jupyter</span>
+          </div>
+          <div class="cs-actions">
+            <button class="cs-ask-ai-btn" data-question="How did you prevent data leakage in Hourly Bike Demand Forecasting?">Ask AI about Bike Forecasting →</button>
+            <a href="https://github.com/vnkrthk08/bike-sharing-demand-forecast" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
+              <span>View on GitHub</span><span>↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
     </div>
   </section>
 
@@ -644,16 +844,29 @@
           return '<strong>Stop Sign Image Classifier (Dec 2025)</strong> is a binary image-classification pipeline built with <strong>PyTorch, TorchVision, OpenCV, and ResNet-18 transfer learning</strong>, covering preprocessing, augmentation, training, validation, and modular inference (<strong>99.4%</strong> confidence).';
         }
 
-        if (text.includes('library') || text.includes('bike') || text.includes('iris') || text.includes('breath') || text.includes('more') || text.includes('java')) {
-          return '<strong>Additional Builds:</strong><br>• <strong>Online Library Management System:</strong> Java, Servlets, JSP, JDBC, MySQL<br>• <strong>Bike Sharing Demand Forecast:</strong> Random Forest &amp; Gradient Boosting<br>• <strong>Iris Classification ML Model:</strong> KNN, SVM &amp; Decision Tree comparison<br>• <strong>Breath of Life:</strong> Node.js REST API &amp; responsive JavaScript frontend';
+        if (text.includes('bike') || text.includes('demand') || text.includes('forecast') || text.includes('xgboost') || text.includes('leakage') || text.includes('lag') || text.includes('ridge') || text.includes('adf') || text.includes('time series')) {
+          if (text.includes('leakage') || text.includes('lag') || text.includes('rolling') || text.includes('split')) {
+            return '<strong>Leak-Free Time Series Features:</strong> All rolling window calculations (<code>rolling_mean_3h</code>) were computed on <code>cnt.shift(1)</code> so only strictly historical observations prior to time <code>t</code> are used. The 17,379-hour dataset was split chronologically (first 80% train, last 20% test) rather than randomly shuffled.';
+          }
+          if (text.includes('xgboost') || text.includes('ridge') || text.includes('compare') || text.includes('mae') || text.includes('rmse') || text.includes('baseline')) {
+            return '<strong>Model Comparison (3,471-hour test set):</strong> Bike demand has strong non-linear rush-hour and weather interactions. <strong>XGBoost</strong> achieved <strong>MAE 28.64 / RMSE 45.69</strong> (64.4% MAE reduction), outperforming <strong>Ridge Regression</strong> (MAE 63.44, RMSE 93.17) and the <code>lag_24h</code> naive baseline (MAE 80.55, RMSE 134.85).';
+          }
+          if (text.includes('notebook') || text.includes('export') || text.includes('json') || text.includes('dataset') || text.includes('uci')) {
+            return '<strong>Reproducibility &amp; Export:</strong> Cell 1 of <code>bike_demand_forecasting.ipynb</code> checks for <code>data/hour.csv</code> and automatically downloads/extracts it from the UCI repository if missing. The trained <code>XGBRegressor</code> is serialized to <code>outputs/xgboost_model.json</code> for downstream inference.';
+          }
+          return '<strong>Hourly Bike Demand Forecasting (2026)</strong> is an end-to-end time series pipeline on <strong>17,379 hourly UCI records</strong> combining EDA, ADF stationarity testing (<code>-47.2542</code>, p=0.00), shifted lag/rolling features, and chronological 80/20 splits — achieving <strong>MAE 28.64 / RMSE 45.69</strong> with <strong>XGBoost</strong> (64.4% MAE reduction vs. baseline).';
         }
 
-        if (text.includes('compare') || text.includes('stack') || text.includes('all') || text.includes('6') || text.includes('tech')) {
-          return '<strong>Tech Stack Overview (6 Flagship Systems):</strong><br>• <strong>KURAL-AVA:</strong> FastAPI, React 19, TypeScript, SQLAlchemy 2.0, Alembic, pytest (262)<br>• <strong>MentiScope:</strong> Python, FastAPI, SQLAlchemy, React/TypeScript, CHC (Gs/Gv-Sp)<br>• <strong>Salary Prediction:</strong> Scikit-learn, Random Forest, Streamlit, Pandas, NumPy, SHAP<br>• <strong>Stop Sign Classifier:</strong> PyTorch, TorchVision, ResNet-18, OpenCV<br>• <strong>Retinal Sensitivity:</strong> Python, scikit-image, SciPy, NumPy, Pandas, Matplotlib<br>• <strong>Vascular Graph Stability:</strong> NetworkX, SciPy, scikit-image, GraphML';
+        if (text.includes('library') || text.includes('iris') || text.includes('breath') || text.includes('more') || text.includes('java')) {
+          return '<strong>Additional Builds:</strong><br>• <strong>Online Library Management System:</strong> Java, Servlets, JSP, JDBC, MySQL<br>• <strong>Iris Classification ML Model:</strong> KNN, SVM &amp; Decision Tree comparison<br>• <strong>Breath of Life:</strong> Node.js REST API &amp; responsive JavaScript frontend';
+        }
+
+        if (text.includes('compare') || text.includes('stack') || text.includes('all') || text.includes('7') || text.includes('6') || text.includes('tech')) {
+          return '<strong>Tech Stack Overview (7 Flagship Systems):</strong><br>• <strong>KURAL AVA:</strong> Python, FastAPI, React, TypeScript, WebSockets, SQLAlchemy (259/259 pytest)<br>• <strong>Mentiscope:</strong> React, TypeScript, FastAPI, Python, SQLite, Vite (10/10 auth suites)<br>• <strong>Salary Prediction:</strong> Scikit-learn, Random Forest, Streamlit, Pandas, NumPy, SHAP<br>• <strong>Stop Sign Classifier:</strong> PyTorch, TorchVision, ResNet-18, OpenCV<br>• <strong>Retinal Sensitivity:</strong> Python, scikit-image, SciPy, NumPy, Pandas, Matplotlib<br>• <strong>Vascular Graph Stability:</strong> NetworkX, SciPy, scikit-image, GraphML<br>• <strong>Bike Demand Forecast:</strong> Python, Pandas, Scikit-learn, XGBoost, Statsmodels, Jupyter';
         }
 
         if (text.includes('github') || text.includes('link') || text.includes('code') || text.includes('resume')) {
-          return 'You can inspect the repositories directly above:<br>• <a href="https://github.com/vnkrthk08/Kural-AVA" target="_blank" style="color:var(--accent);">KURAL-AVA (GitHub) ↗</a><br>• <a href="IITM_Internship_Offer_Mentiscope.pdf" target="_blank" style="color:var(--accent);">MentiScope IITM Selection Letter ↗</a><br>• <a href="https://github.com/vnkrthk08/Employee-Salary-Prediction" target="_blank" style="color:var(--accent);">Salary Prediction (GitHub) ↗</a><br>• <a href="https://github.com/vnkrthk08/Stop-Sign-Recognition-ML" target="_blank" style="color:var(--accent);">Stop Sign Classifier (GitHub) ↗</a>';
+          return 'You can inspect the repositories directly above:<br>• <a href="https://github.com/vnkrthk08/AI-BANKING-AGENT.git" target="_blank" style="color:var(--accent);">KURAL AVA (GitHub) ↗</a><br>• <a href="IITM_Internship_Offer_Mentiscope.pdf" target="_blank" style="color:var(--accent);">Mentiscope IITM Selection Letter ↗</a><br>• <a href="https://github.com/vnkrthk08/Employee-Salary-Prediction" target="_blank" style="color:var(--accent);">Salary Prediction (GitHub) ↗</a><br>• <a href="https://github.com/vnkrthk08/Stop-Sign-Recognition-ML" target="_blank" style="color:var(--accent);">Stop Sign Classifier (GitHub) ↗</a><br>• <a href="https://github.com/vnkrthk08/bike-sharing-demand-forecast" target="_blank" style="color:var(--accent);">Bike Demand Forecast (GitHub) ↗</a>';
         }
 
         return 'Great question! Ask me about <strong>KURAL-AVA</strong>, <strong>MentiScope</strong>, <strong>Salary Prediction</strong>, <strong>Stop Sign Classifier</strong>, <strong>Retinal Vessel Sensitivity</strong>, <strong>Vascular Graph Stability</strong>, or his <strong>Additional Builds</strong> (Java Library System, Bike Forecast, Iris ML, Breath of Life).';
