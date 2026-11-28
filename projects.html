@@ -14,9 +14,93 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=15" />
+
+  <!-- WELCOME TO MY WORLD PRELOADER (Exact Nikola Radeski Portfolio Transition) -->
+  <style>
+    #projects-preloader {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      background: #000000;
+      color: #ffffff;
+      font-family: 'General Sans', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999999;
+      opacity: 1;
+      transition: opacity 0.5s ease;
+      pointer-events: all;
+    }
+    #projects-preloader.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    #projects-preloader .preloader-title {
+      display: inline-block;
+      font-size: clamp(24px, 3vw, 44px);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.5px;
+      text-align: center;
+      padding: 0 20px;
+    }
+    #projects-preloader .preloader-line {
+      display: inline;
+    }
+    #projects-preloader .preloader-line-1::after {
+      content: " ";
+    }
+    @media (max-width: 640px) {
+      #projects-preloader .preloader-line {
+        display: block;
+      }
+      #projects-preloader .preloader-line-1::after {
+        content: "";
+      }
+    }
+    #projects-preloader .preloader-line span {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: welcomeRiseUpFade 0.25s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+      will-change: transform, opacity;
+    }
+    @keyframes welcomeRiseUpFade {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    body.projects-preloader-active {
+      overflow: hidden !important;
+    }
+  </style>
 </head>
 
-<body>
+<body class="projects-preloader-active">
+  <div id="projects-preloader" aria-hidden="true">
+    <div class="preloader-title">
+      <span class="preloader-line preloader-line-1">
+        <span style="animation-delay:0.04s">W</span><span style="animation-delay:0.08s">e</span><span style="animation-delay:0.12s">l</span><span style="animation-delay:0.16s">c</span><span style="animation-delay:0.20s">o</span><span style="animation-delay:0.24s">m</span><span style="animation-delay:0.28s">e</span>
+      </span>
+      <span class="preloader-line preloader-line-2">
+        <span style="animation-delay:0.36s">t</span><span style="animation-delay:0.40s">o</span><span style="animation-delay:0.44s">&nbsp;</span><span style="animation-delay:0.48s">m</span><span style="animation-delay:0.52s">y</span><span style="animation-delay:0.56s">&nbsp;</span><span style="animation-delay:0.60s">w</span><span style="animation-delay:0.64s">o</span><span style="animation-delay:0.68s">r</span><span style="animation-delay:0.72s">l</span><span style="animation-delay:0.76s">d</span><span style="animation-delay:0.80s">!</span>
+      </span>
+    </div>
+  </div>
+  <script>
+    (function() {
+      var pl = document.getElementById('projects-preloader');
+      if (!pl) return;
+      // Hold briefly after "!" finishes rising (1050ms) -> fade out smoothly at 1900ms
+      setTimeout(function() {
+        pl.classList.add('hidden');
+        document.body.classList.remove('projects-preloader-active');
+      }, 1900);
+    })();
+  </script>
   <div class="bg-mesh-canvas" aria-hidden="true"></div>
 
   <!-- TOP MINIMAL HEADER -->
