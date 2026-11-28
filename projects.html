@@ -193,48 +193,49 @@
         </div>
       </article>
 
-      <!-- 02: Team MentiScope -->
+      <!-- 02: Mentiscope -->
       <article id="mentiscope" class="case-study-card" data-category="research">
         <div class="project-mockup-frame">
           <div class="pmf-window-bar">
             <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
             <span class="pmf-url-pill">mentiscope.com</span>
-            <span style="font-family:var(--font-mono); font-size:10px; color:#f97316;">● NIRMAAN IITM</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#f97316;">● 10/10 AUTH PASS</span>
           </div>
           <div class="pmf-body">
             <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-              <span class="pmf-badge">INCUBATED RESEARCH</span>
-              <span class="pmf-metric">Psychometric · <span>5,000+ Stimuli</span></span>
+              <span class="pmf-badge">FULL-STACK WEB PLATFORM</span>
+              <span class="pmf-metric">Vite Build · <span>2,727 Modules</span></span>
             </div>
-            <div class="pmf-hero-title">Team MentiScope</div>
+            <div class="pmf-hero-title">Mentiscope</div>
             <div class="pmf-interactive-ui">
-              <div style="color:#f472b6; margin-bottom:4px;">&gt; MODEL: <span style="color:#cbd5e1;">CHC Framework (Gs/Gv-Sp)</span></div>
-              <div style="color:#38bdf8;">&gt; REACTION_LATENCY: <span style="color:#4ade80;">14.2ms avg (Normed)</span></div>
-              <div style="color:#94a3b8; margin-top:4px;">✓ IIT Madras Incubation Selection Confirmed</div>
+              <div style="color:#f472b6; margin-bottom:4px;">&gt; MODEL: <span style="color:#cbd5e1;">CHC Framework · DPDP Compliant</span></div>
+              <div style="color:#38bdf8;">&gt; PIPELINE: <span style="color:#4ade80;">SQLite + TLS SMTP (Port 587)</span></div>
+              <div style="color:#94a3b8; margin-top:4px;">✓ 10/10 Auth &amp; Security Suites Passed (10.86s)</div>
             </div>
           </div>
         </div>
 
         <div>
           <div class="cs-meta-row">
-            <span class="proj-cat">02 · AI Cognitive Systems</span>
-            <span class="proj-year">Jun 2026 – Present · IITM NIRMAAN</span>
+            <span class="proj-cat">02 · Full-Stack Web Platform</span>
+            <span class="proj-year">2026 · Active Prototype / Pre-Incubation</span>
           </div>
-          <h2 class="cs-title">MentiScope Assessment Engine</h2>
+          <h2 class="cs-title">Mentiscope</h2>
           <div class="cs-breakdown">
-            <p class="cs-point"><strong>Problem:</strong> Static psychometric batteries suffer from memorization bias and lack automated stimulus calibration across cognitive sub-domains.</p>
-            <p class="cs-point"><strong>Architecture:</strong> Developed Python stimulus-generation modules grounded in the <strong>CHC psychometric framework (Gs/Gv-Sp)</strong>, contributed <strong>FastAPI + SQLAlchemy</strong> backend telemetry and session persistence, and integrated REST APIs with <strong>React + TypeScript</strong> components.</p>
-            <p class="cs-point"><strong>Verified Impact:</strong> Generates and processes <strong>5,000+ cognitive assessment-stimulus combinations in under 10 minutes</strong> with normed <strong>14.2ms average reaction latency</strong>.</p>
+            <p class="cs-point"><strong>Problem:</strong> Resolving layout regressions (stacked dual footers and premature viewport scroll triggers) and broken automated contact inquiry delivery between the React frontend and FastAPI backend.</p>
+            <p class="cs-point"><strong>Architecture:</strong> <strong>React + TypeScript</strong> frontend served via a <strong>Vite / Express</strong> development proxy communicating with a <strong>Python FastAPI</strong> backend; inquiries persist to an <strong>SQLite</strong> <code>contact_inquiries</code> table and trigger direct background delivery via Google SMTP with secure TLS authentication.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> <strong>10/10</strong> automated test suites passed in <code>test_production_auth_and_security.py</code> (10.86s); <strong>2,727</strong> frontend modules compiled cleanly in production build (<code>npx vite build</code> in 36.04s); live end-to-end SMTP mail dispatch verified with sub-second delivery.</p>
           </div>
           <div class="proj-tags-list">
-            <span class="proj-tag-item">Python</span>
+            <span class="proj-tag-item">React</span>
+            <span class="proj-tag-item">TypeScript</span>
             <span class="proj-tag-item">FastAPI</span>
-            <span class="proj-tag-item">SQLAlchemy</span>
-            <span class="proj-tag-item">React + TypeScript</span>
-            <span class="proj-tag-item">CHC Framework</span>
+            <span class="proj-tag-item">Python</span>
+            <span class="proj-tag-item">SQLite</span>
+            <span class="proj-tag-item">Vite</span>
           </div>
           <div class="cs-actions">
-            <button class="cs-ask-ai-btn" data-question="Explain MentiScope's CHC framework and your role at IITM NIRMAAN.">Ask AI about MentiScope →</button>
+            <button class="cs-ask-ai-btn" data-question="What is Mentiscope and how was the contact pipeline architected?">Ask AI about Mentiscope →</button>
             <a href="IITM_Internship_Offer_Mentiscope.pdf" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
               <span>Selection Letter</span><span>↗</span>
             </a>
@@ -617,8 +618,14 @@
           return '<strong>KURAL AVA</strong> enforces an <em>"AI Understands, Deterministic Rules Decide"</em> dual-layer architecture: the LLM is restricted strictly to advisory intent parsing, while an authoritative <strong>Finite State Machine (FSM)</strong> in <strong>FastAPI + SQLAlchemy</strong> validates state transitions and serves pre-certified banking templates via <strong>Sarvam Bulbul TTS</strong> — backed by <strong>259/259 passing Pytest regression tests</strong>.';
         }
 
-        if (text.includes('mentiscope') || text.includes('chc') || text.includes('nirmaan') || text.includes('iitm') || text.includes('stimuli') || text.includes('cognitive')) {
-          return '<strong>MentiScope Assessment Engine</strong> (Jun 2026 – Present, <strong>IITM NIRMAAN ecosystem</strong>): Vinay developed Python modules generating and processing <strong>5,000+ cognitive assessment-stimulus combinations in under 10 minutes</strong> under the <strong>CHC framework (Gs/Gv-Sp)</strong>, plus FastAPI/SQLAlchemy telemetry components and React/TypeScript REST integrations.';
+        if (text.includes('mentiscope') || text.includes('chc') || text.includes('nirmaan') || text.includes('iitm') || text.includes('stimuli') || text.includes('cognitive') || text.includes('smtp') || text.includes('contact') || text.includes('dpdp') || text.includes('proxy') || text.includes('footer')) {
+          if (text.includes('smtp') || text.includes('contact') || text.includes('inquiry') || text.includes('mail') || text.includes('pipeline')) {
+            return '<strong>Mentiscope Contact &amp; SMTP Pipeline:</strong> Form submissions dispatch via <code>/api/contact/submit</code> to <strong>FastAPI</strong>, persist to an <strong>SQLite</strong> <code>contact_inquiries</code> table with unique tracking IDs, and send automatically over TLS port 587 via <code>smtplib</code> using secure Google App Passwords (with offline <code>mailto:</code> fallback).';
+          }
+          if (text.includes('bug') || text.includes('hardest') || text.includes('footer') || text.includes('proxy') || text.includes('vite') || text.includes('5173')) {
+            return '<strong>Hardest Bugs Solved in Mentiscope:</strong> (1) Fixed a dual-footer rendering bug caused by conflicting parent-child viewport overflow containers between <code>LandingPage.tsx</code> and <code>App.tsx</code>. (2) Diagnosed an API proxy drop in <code>server.ts</code> where missing <code>/api/contact*</code> route rules silently blocked client submissions on port 5173 from reaching FastAPI on port 8000.';
+          }
+          return '<strong>Mentiscope</strong> is a cognitive assessment platform incubated at <strong>NIRMAAN, IIT Madras</strong>, built with <strong>React + TypeScript + Vite</strong> and a <strong>FastAPI + SQLite</strong> backend. It measures problem-solving agility, perceptual speed, and reasoning rooted in the <strong>CHC framework</strong>, passing <strong>10/10</strong> auth &amp; security test suites and compiling <strong>2,727</strong> frontend modules cleanly.';
         }
 
         if (text.includes('vessel') || text.includes('sensitivity') || text.includes('hrf') || text.includes('dice') || text.includes('iou') || text.includes('erosion')) {
