@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Tamil:wght@400;600&family=Noto+Sans+Telugu:wght@400;600&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Malayalam:wght@400;600&family=Noto+Sans+Bengali:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Oriya:wght@400;600&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="stylesheet" href="styles.css?v=14" />
 
   <!-- PRELOADER CRITICAL CSS — Exact Nikola Radeski "Hello" letter-by-letter riseUpFade -->
   <style>
@@ -431,209 +431,55 @@
   </section>
 
   <!-- =====================================================================
-       SELECTED PROJECTS SHOWCASE (2X2 NIKOLA GRID WITH MOCKUPS)
+       SELECTED PROJECTS TEASER (OPTION 2: EDITORIAL LIST + PEEK VEIL → projects.html)
   ===================================================================== -->
   <section id="projects" class="section-spacing">
     <div class="container">
       <span class="section-kicker">/ Portfolio Work Samples</span>
       <h2 class="section-title">Selected <span class="orange">Systems &amp; Projects</span></h2>
       <p class="section-subtitle">
-        A curated selection of shipped engineering systems spanning agentic AI, computer vision, data regression, and full-stack architecture.
+        Four shipped engineering systems spanning agentic AI, cognitive research, ML regression, and real-time computer vision.
       </p>
 
-      <div class="projects-grid">
-        
-        <!-- Project 1: KURAL-AVA -->
-        <div class="project-card">
-          <div class="project-visual">
-            <div class="project-mockup-frame">
-              <div class="pmf-window-bar">
-                <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
-                <span class="pmf-url-pill">kural-ava // banking-agent</span>
-                <span style="font-family:var(--font-mono); font-size:10px; color:#22c55e;">● 262/262 PASS</span>
-              </div>
-              <div class="pmf-body">
-                <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-                  <span class="pmf-badge">FLAGSHIP · BFSI AGENT</span>
-                  <span class="pmf-metric">Deterministic · <span>Zero Hallucination</span></span>
-                </div>
-                <div class="pmf-hero-title">KURAL-AVA</div>
-                <div class="pmf-interactive-ui">
-                  <div style="color:#60a5fa; margin-bottom:4px;">&gt; FSM_STATE: <span style="color:#4ade80;">AUTH_CONFIRMED</span></div>
-                  <div style="color:#94a3b8;">&gt; ACTION: <span style="color:#facc15;">DISPATCH_TRANSFER</span> [₹50,000.00]</div>
-                  <div style="color:#a78bfa; margin-top:4px;">✓ Invariants: 262 Pytest Specs Verified (100%)</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="project-content">
-            <div>
-              <div class="proj-cat-row">
-                <span class="proj-cat">Agentic AI &amp; Full-Stack</span>
-                <span class="proj-year">2026 · Shipped</span>
-              </div>
-              <h3 class="proj-name">KURAL-AVA Banking Platform</h3>
-              <p class="proj-summary">
-                Deterministic FSM-driven banking agent built for regulated BFSI applications. Features a FastAPI backend, React 19 + TypeScript frontend, SQLAlchemy 2.0 ORM, and Alembic migrations.
-              </p>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-tags-list">
-                <span class="proj-tag-item">FastAPI</span>
-                <span class="proj-tag-item">React 19</span>
-                <span class="proj-tag-item">TypeScript</span>
-                <span class="proj-tag-item">pytest</span>
-              </div>
-              <a href="https://github.com/vnkrthk08/Kural-AVA" target="_blank" class="proj-link-arrow" aria-label="View KURAL-AVA on GitHub">
-                ↗
-              </a>
-            </div>
-          </div>
+      <div class="projects-teaser-wrap">
+        <div class="projects-teaser-table">
+          <a href="projects.html#kural-ava" class="pt-row">
+            <span class="pt-index">01</span>
+            <span class="pt-title">KURAL-AVA Banking Platform</span>
+            <span class="pt-desc">Deterministic FSM-driven banking agent for regulated BFSI workflows with FastAPI, React 19, and 262 passing pytest specs — zero hallucination on state transitions.</span>
+            <span class="pt-pill">BFSI AGENT</span>
+          </a>
+
+          <a href="projects.html#mentiscope" class="pt-row">
+            <span class="pt-index">02</span>
+            <span class="pt-title">MentiScope Assessment Engine</span>
+            <span class="pt-desc">Cognitive psychometric platform incubated at IITM NIRMAAN, generating 5,000+ CHC-grounded stimuli (Gs/Gv-Sp) with normed 14.2ms reaction latency.</span>
+            <span class="pt-pill">IITM NIRMAAN</span>
+          </a>
+
+          <a href="projects.html#salary-predictor" class="pt-row">
+            <span class="pt-index">03</span>
+            <span class="pt-title">Employee Compensation Predictor</span>
+            <span class="pt-desc">End-to-end 10-fold ensemble regression pipeline (R² = 0.92, RMSE 0.042) with SHAP interpretability for real-time compensation modeling.</span>
+            <span class="pt-pill">ML PIPELINE</span>
+          </a>
+
+          <a href="projects.html#stop-sign" class="pt-row pt-row-fade">
+            <span class="pt-index">04</span>
+            <span class="pt-title">Stop Sign Autonomous Classifier</span>
+            <span class="pt-desc">Real-time 60 FPS computer vision pipeline built with OpenCV and Haar feature cascades (0.4ms detection, 99.4% confidence) across varied lighting conditions.</span>
+            <span class="pt-pill">COMPUTER VISION</span>
+          </a>
         </div>
 
-        <!-- Project 2: Team MentiScope -->
-        <div class="project-card">
-          <div class="project-visual">
-            <div class="project-mockup-frame">
-              <div class="pmf-window-bar">
-                <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
-                <span class="pmf-url-pill">mentiscope.com</span>
-                <span style="font-family:var(--font-mono); font-size:10px; color:#f97316;">● NIRMAAN IITM</span>
-              </div>
-              <div class="pmf-body">
-                <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-                  <span class="pmf-badge">INCUBATED RESEARCH</span>
-                  <span class="pmf-metric">Psychometric · <span>5,000+ Stimuli</span></span>
-                </div>
-                <div class="pmf-hero-title">Team MentiScope</div>
-                <div class="pmf-interactive-ui">
-                  <div style="color:#f472b6; margin-bottom:4px;">&gt; MODEL: <span style="color:#cbd5e1;">CHC Framework (Gs/Gv-Sp)</span></div>
-                  <div style="color:#38bdf8;">&gt; REACTION_LATENCY: <span style="color:#4ade80;">14.2ms avg (Normed)</span></div>
-                  <div style="color:#94a3b8; margin-top:4px;">✓ IIT Madras Incubation Selection Confirmed</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="project-content">
-            <div>
-              <div class="proj-cat-row">
-                <span class="proj-cat">AI Cognitive Systems</span>
-                <span class="proj-year">2025 · Incubation</span>
-              </div>
-              <h3 class="proj-name">MentiScope Assessment Engine</h3>
-              <p class="proj-summary">
-                Cognitive psychometric platform developed at IIT Madras incubation center. Designed automated stimulus-generation modules based on the CHC psychometric framework (Gs/Gv-Sp).
-              </p>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-tags-list">
-                <span class="proj-tag-item">Python</span>
-                <span class="proj-tag-item">CHC Framework</span>
-                <span class="proj-tag-item">NIRMAAN IITM</span>
-              </div>
-              <a href="IITM_Internship_Offer_Mentiscope.pdf" target="_blank" class="proj-link-arrow" aria-label="View Selection Letter">
-                ↗
-              </a>
-            </div>
-          </div>
-        </div>
+        <div class="projects-teaser-veil" aria-hidden="true"></div>
 
-        <!-- Project 3: Employee Salary Predictor -->
-        <div class="project-card">
-          <div class="project-visual">
-            <div class="project-mockup-frame">
-              <div class="pmf-window-bar">
-                <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
-                <span class="pmf-url-pill">compensation-ml // regression</span>
-                <span style="font-family:var(--font-mono); font-size:10px; color:#38bdf8;">● R² = 0.92</span>
-              </div>
-              <div class="pmf-body">
-                <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-                  <span class="pmf-badge">ML PIPELINE</span>
-                  <span class="pmf-metric">Validation · <span>92% Accurate</span></span>
-                </div>
-                <div class="pmf-hero-title">Salary Predictor</div>
-                <div class="pmf-interactive-ui">
-                  <div style="color:#34d399; margin-bottom:4px;">&gt; CROSS_VAL: <span style="color:#f8fafc;">10-Fold Ensemble Regressor</span></div>
-                  <div style="color:#94a3b8;">&gt; LOSS: <span style="color:#f43f5e;">RMSE 0.042</span> · SHAP Interpretable</div>
-                  <div style="color:#fbbf24; margin-top:4px;">✓ Real-Time Parameter Inference Pipeline</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="project-content">
-            <div>
-              <div class="proj-cat-row">
-                <span class="proj-cat">Machine Learning</span>
-                <span class="proj-year">2025 · Live</span>
-              </div>
-              <h3 class="proj-name">Employee Compensation Predictor</h3>
-              <p class="proj-summary">
-                End-to-end regression pipeline with feature engineering, cross-validation, and hyperparameter tuning. Produces interpretable visualization reports translating model outputs into actionable insights.
-              </p>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-tags-list">
-                <span class="proj-tag-item">Scikit-learn</span>
-                <span class="proj-tag-item">Pandas</span>
-                <span class="proj-tag-item">NumPy</span>
-                <span class="proj-tag-item">Regression</span>
-              </div>
-              <a href="https://github.com/vnkrthk08/Employee-Salary-Prediction" target="_blank" class="proj-link-arrow" aria-label="View Salary Predictor on GitHub">
-                ↗
-              </a>
-            </div>
-          </div>
+        <div class="projects-teaser-cta-bar">
+          <a href="projects.html" class="projects-explore-cta">
+            <span>Want to explore more on my projects?</span>
+            <span class="cta-arrow">→</span>
+          </a>
         </div>
-
-        <!-- Project 4: Stop Sign Image Classifier -->
-        <div class="project-card">
-          <div class="project-visual">
-            <div class="project-mockup-frame">
-              <div class="pmf-window-bar">
-                <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
-                <span class="pmf-url-pill">cv-inference // camera-hud</span>
-                <span style="font-family:var(--font-mono); font-size:10px; color:#ef4444;">● 60 FPS</span>
-              </div>
-              <div class="pmf-body">
-                <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-                  <span class="pmf-badge">COMPUTER VISION</span>
-                  <span class="pmf-metric">Cascade · <span>Real-Time</span></span>
-                </div>
-                <div class="pmf-hero-title">Stop Sign Vision</div>
-                <div class="pmf-interactive-ui">
-                  <div style="color:#ef4444; margin-bottom:4px;">[+] TARGET_DETECTED: <span style="color:#f8fafc;">STOP_SIGN (99.4%)</span></div>
-                  <div style="color:#94a3b8;">&gt; BOUNDING_BOX: <span style="color:#38bdf8;">[x:142, y:88, w:180, h:180]</span></div>
-                  <div style="color:#4ade80; margin-top:4px;">✓ Haar Feature Cascade Detection: 0.4ms</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="project-content">
-            <div>
-              <div class="proj-cat-row">
-                <span class="proj-cat">Computer Vision</span>
-                <span class="proj-year">2025 · Live</span>
-              </div>
-              <h3 class="proj-name">Stop Sign Autonomous Classifier</h3>
-              <p class="proj-summary">
-                Binary image classifier using Haar cascade detection and OpenCV preprocessing. Production-ready inference pipeline verifying decision boundaries under varied lighting and scale conditions.
-              </p>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-tags-list">
-                <span class="proj-tag-item">OpenCV</span>
-                <span class="proj-tag-item">Haar Cascade</span>
-                <span class="proj-tag-item">Python</span>
-                <span class="proj-tag-item">Vision AI</span>
-              </div>
-              <a href="https://github.com/vnkrthk08/Stop-Sign-Recognition-ML" target="_blank" class="proj-link-arrow" aria-label="View Stop Sign on GitHub">
-                ↗
-              </a>
-            </div>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>

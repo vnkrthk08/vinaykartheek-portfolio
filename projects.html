@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Deep-dive engineering case studies and interactive Project AI Assistant for Vinay Kartheek Bathala's shipped systems: KURAL-AVA, MentiScope, Employee Compensation Predictor, and Stop Sign Autonomous Classifier." />
+  <title>Projects &amp; AI Assistant — Vinay Kartheek</title>
+
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=general-sans@400,500,600,700&display=swap" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=14" />
+</head>
+
+<body>
+  <div class="bg-mesh-canvas" aria-hidden="true"></div>
+
+  <!-- TOP MINIMAL HEADER -->
+  <header class="top-header">
+    <div class="container">
+      <div class="top-header-inner">
+        <div class="brand-meta">
+          <a href="index.html" class="brand-meta-name" style="text-decoration:none;">Vinay Kartheek</a>
+          <span class="brand-meta-sep" style="color:var(--text-muted)">·</span>
+          <span class="brand-meta-role">Systems &amp; Project Deep-Dives</span>
+        </div>
+        <div class="top-header-actions">
+          <a href="index.html" class="top-header-resume">
+            <span>← Back to Portfolio</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO + FILTERS -->
+  <section class="projects-page-hero">
+    <div class="container">
+      <span class="section-kicker">/ Full Engineering Archive</span>
+      <h1 class="section-title">Shipped <span class="orange">Systems &amp; Architecture</span></h1>
+      <p class="section-subtitle">
+        Detailed technical breakdowns of my four core engineering projects — or ask the Project AI Assistant below for architecture trade-offs, test coverage, and stack specifics.
+      </p>
+
+      <div class="projects-filter-bar" role="tablist" aria-label="Filter projects by domain">
+        <button class="pf-btn active" data-filter="all">All Projects (4)</button>
+        <button class="pf-btn" data-filter="agentic">Agentic AI &amp; Full-Stack</button>
+        <button class="pf-btn" data-filter="research">Cognitive Research</button>
+        <button class="pf-btn" data-filter="ml-vision">ML &amp; Computer Vision</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDIES STACK -->
+  <section class="case-studies-stack">
+    <div class="container" style="display:flex; flex-direction:column; gap:32px;">
+
+      <!-- 01: KURAL-AVA -->
+      <article id="kural-ava" class="case-study-card" data-category="agentic">
+        <div class="project-mockup-frame">
+          <div class="pmf-window-bar">
+            <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
+            <span class="pmf-url-pill">kural-ava // banking-agent</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#22c55e;">● 262/262 PASS</span>
+          </div>
+          <div class="pmf-body">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <span class="pmf-badge">FLAGSHIP · BFSI AGENT</span>
+              <span class="pmf-metric">Deterministic · <span>Zero Hallucination</span></span>
+            </div>
+            <div class="pmf-hero-title">KURAL-AVA</div>
+            <div class="pmf-interactive-ui">
+              <div style="color:#60a5fa; margin-bottom:4px;">&gt; FSM_STATE: <span style="color:#4ade80;">AUTH_CONFIRMED</span></div>
+              <div style="color:#94a3b8;">&gt; ACTION: <span style="color:#facc15;">DISPATCH_TRANSFER</span> [₹50,000.00]</div>
+              <div style="color:#a78bfa; margin-top:4px;">✓ Invariants: 262 Pytest Specs Verified (100%)</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cs-meta-row">
+            <span class="proj-cat">01 · Agentic AI &amp; Full-Stack</span>
+            <span class="proj-year">2026 · Shipped</span>
+          </div>
+          <h2 class="cs-title">KURAL-AVA Banking Platform</h2>
+          <div class="cs-breakdown">
+            <p class="cs-point"><strong>Problem:</strong> Probabilistic LLMs cannot be trusted to improvise financial state transitions, beneficiary checks, or transaction limits in regulated BFSI environments.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Built a deterministic Finite State Machine (FSM) orchestration layer in <strong>FastAPI</strong> backed by <strong>SQLAlchemy 2.0</strong> and <strong>Alembic</strong> migrations, paired with a typed <strong>React 19 + TypeScript</strong> frontend.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> <strong>262 automated pytest specs</strong> passing across boundary conditions, idempotency, and state-transition invariants — ensuring zero hallucinated financial actions.</p>
+          </div>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">FastAPI</span>
+            <span class="proj-tag-item">React 19</span>
+            <span class="proj-tag-item">TypeScript</span>
+            <span class="proj-tag-item">SQLAlchemy 2.0</span>
+            <span class="proj-tag-item">Alembic</span>
+            <span class="proj-tag-item">pytest (262)</span>
+          </div>
+          <div class="cs-actions">
+            <button class="cs-ask-ai-btn" data-question="How does KURAL-AVA prevent hallucinations in banking workflows?">Ask AI about KURAL-AVA →</button>
+            <a href="https://github.com/vnkrthk08/Kural-AVA" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
+              <span>View on GitHub</span><span>↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02: Team MentiScope -->
+      <article id="mentiscope" class="case-study-card" data-category="research">
+        <div class="project-mockup-frame">
+          <div class="pmf-window-bar">
+            <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
+            <span class="pmf-url-pill">mentiscope.com</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#f97316;">● NIRMAAN IITM</span>
+          </div>
+          <div class="pmf-body">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <span class="pmf-badge">INCUBATED RESEARCH</span>
+              <span class="pmf-metric">Psychometric · <span>5,000+ Stimuli</span></span>
+            </div>
+            <div class="pmf-hero-title">Team MentiScope</div>
+            <div class="pmf-interactive-ui">
+              <div style="color:#f472b6; margin-bottom:4px;">&gt; MODEL: <span style="color:#cbd5e1;">CHC Framework (Gs/Gv-Sp)</span></div>
+              <div style="color:#38bdf8;">&gt; REACTION_LATENCY: <span style="color:#4ade80;">14.2ms avg (Normed)</span></div>
+              <div style="color:#94a3b8; margin-top:4px;">✓ IIT Madras Incubation Selection Confirmed</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cs-meta-row">
+            <span class="proj-cat">02 · AI Cognitive Systems</span>
+            <span class="proj-year">2025 · Incubation</span>
+          </div>
+          <h2 class="cs-title">MentiScope Assessment Engine</h2>
+          <div class="cs-breakdown">
+            <p class="cs-point"><strong>Problem:</strong> Static psychometric batteries suffer from memorization bias and lack automated stimulus calibration across cognitive sub-domains.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Engineered automated stimulus-generation modules as an AI Intern with <strong>Team MentiScope</strong> (incubated at <strong>NIRMAAN, IIT Madras</strong>), grounded in the Cattell-Horn-Carroll (<strong>CHC Gs/Gv-Sp</strong>) framework.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> Processed and calibrated <strong>5,000+ cognitive stimuli</strong> with normed <strong>14.2ms average reaction latency</strong> tracking.</p>
+          </div>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">Python</span>
+            <span class="proj-tag-item">CHC Framework (Gs/Gv-Sp)</span>
+            <span class="proj-tag-item">Psychometrics</span>
+            <span class="proj-tag-item">IITM NIRMAAN</span>
+          </div>
+          <div class="cs-actions">
+            <button class="cs-ask-ai-btn" data-question="Explain MentiScope's CHC framework and your role at IITM NIRMAAN.">Ask AI about MentiScope →</button>
+            <a href="IITM_Internship_Offer_Mentiscope.pdf" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
+              <span>Selection Letter</span><span>↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03: Employee Compensation Predictor -->
+      <article id="salary-predictor" class="case-study-card" data-category="ml-vision">
+        <div class="project-mockup-frame">
+          <div class="pmf-window-bar">
+            <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
+            <span class="pmf-url-pill">compensation-ml // regression</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#38bdf8;">● R² = 0.92</span>
+          </div>
+          <div class="pmf-body">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <span class="pmf-badge">ML PIPELINE</span>
+              <span class="pmf-metric">Validation · <span>92% Accurate</span></span>
+            </div>
+            <div class="pmf-hero-title">Salary Predictor</div>
+            <div class="pmf-interactive-ui">
+              <div style="color:#34d399; margin-bottom:4px;">&gt; CROSS_VAL: <span style="color:#f8fafc;">10-Fold Ensemble Regressor</span></div>
+              <div style="color:#94a3b8;">&gt; LOSS: <span style="color:#f43f5e;">RMSE 0.042</span> · SHAP Interpretable</div>
+              <div style="color:#fbbf24; margin-top:4px;">✓ Real-Time Parameter Inference Pipeline</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cs-meta-row">
+            <span class="proj-cat">03 · Machine Learning</span>
+            <span class="proj-year">2025 · Live</span>
+          </div>
+          <h2 class="cs-title">Employee Compensation Predictor</h2>
+          <div class="cs-breakdown">
+            <p class="cs-point"><strong>Problem:</strong> Compensation benchmarking often relies on opaque heuristics rather than reproducible, explainable statistical modeling.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Built an end-to-end <strong>Scikit-learn</strong> regression pipeline with structured feature engineering, 10-fold cross-validation, hyperparameter tuning, and <strong>SHAP</strong> feature-attribution reports.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> Achieved <strong>R² = 0.92</strong> (92% variance explained) and <strong>RMSE 0.042</strong> with real-time parameter inference.</p>
+          </div>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">Scikit-learn</span>
+            <span class="proj-tag-item">Pandas</span>
+            <span class="proj-tag-item">NumPy</span>
+            <span class="proj-tag-item">SHAP</span>
+            <span class="proj-tag-item">10-Fold CV</span>
+          </div>
+          <div class="cs-actions">
+            <button class="cs-ask-ai-btn" data-question="What metrics and validation did the Employee Compensation Predictor achieve?">Ask AI about Salary Predictor →</button>
+            <a href="https://github.com/vnkrthk08/Employee-Salary-Prediction" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
+              <span>View on GitHub</span><span>↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 04: Stop Sign Autonomous Classifier -->
+      <article id="stop-sign" class="case-study-card" data-category="ml-vision">
+        <div class="project-mockup-frame">
+          <div class="pmf-window-bar">
+            <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
+            <span class="pmf-url-pill">cv-inference // camera-hud</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#ef4444;">● 60 FPS</span>
+          </div>
+          <div class="pmf-body">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <span class="pmf-badge">COMPUTER VISION</span>
+              <span class="pmf-metric">Cascade · <span>Real-Time</span></span>
+            </div>
+            <div class="pmf-hero-title">Stop Sign Vision</div>
+            <div class="pmf-interactive-ui">
+              <div style="color:#ef4444; margin-bottom:4px;">[+] TARGET_DETECTED: <span style="color:#f8fafc;">STOP_SIGN (99.4%)</span></div>
+              <div style="color:#94a3b8;">&gt; BOUNDING_BOX: <span style="color:#38bdf8;">[x:142, y:88, w:180, h:180]</span></div>
+              <div style="color:#4ade80; margin-top:4px;">✓ Haar Feature Cascade Detection: 0.4ms</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cs-meta-row">
+            <span class="proj-cat">04 · Computer Vision</span>
+            <span class="proj-year">2025 · Live</span>
+          </div>
+          <h2 class="cs-title">Stop Sign Autonomous Classifier</h2>
+          <div class="cs-breakdown">
+            <p class="cs-point"><strong>Problem:</strong> Real-time traffic sign recognition must maintain low latency and stable decision boundaries across variable lighting, scale, and occlusion.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Implemented a lightweight binary vision pipeline in <strong>Python + OpenCV</strong> using Haar feature cascade detection and contrast/scale preprocessing.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> Runs at <strong>60 FPS</strong> with <strong>0.4ms cascade detection</strong> and <strong>99.4% target confidence</strong> under varied lighting conditions.</p>
+          </div>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">OpenCV</span>
+            <span class="proj-tag-item">Haar Cascade</span>
+            <span class="proj-tag-item">Python</span>
+            <span class="proj-tag-item">60 FPS Inference</span>
+          </div>
+          <div class="cs-actions">
+            <button class="cs-ask-ai-btn" data-question="How does the Stop Sign Autonomous Classifier achieve 60 FPS?">Ask AI about Stop Sign Vision →</button>
+            <a href="https://github.com/vnkrthk08/Stop-Sign-Recognition-ML" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
+              <span>View on GitHub</span><span>↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- INTERACTIVE PROJECT AI CHATBOT -->
+  <section id="project-ai" class="project-ai-section">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:28px;">
+        <span class="section-kicker">/ Interactive Assistant</span>
+        <h2 class="section-title">Ask <span class="orange">Project AI</span></h2>
+        <p class="section-subtitle" style="margin:0 auto;">
+          Ask anything about architecture choices, verified test metrics, or tech stacks across Vinay's four projects.
+        </p>
+      </div>
+
+      <div class="project-ai-card">
+        <div class="ai-card-header">
+          <div class="ai-header-left">
+            <span class="status-dot-green"></span>
+            <div>
+              <div class="ai-header-title">Vinay's Project AI Assistant</div>
+              <div class="ai-header-sub">Grounded in KURAL-AVA · MentiScope · Salary Predictor · Stop Sign Vision</div>
+            </div>
+          </div>
+          <button class="ai-clear-btn" id="aiClearBtn">Reset chat</button>
+        </div>
+
+        <div class="ai-quick-chips">
+          <button class="ai-chip" data-q="How does KURAL-AVA prevent hallucinations in banking workflows?">How does KURAL-AVA prevent hallucinations?</button>
+          <button class="ai-chip" data-q="Explain MentiScope's CHC framework and your role at IITM NIRMAAN.">MentiScope &amp; IITM NIRMAAN</button>
+          <button class="ai-chip" data-q="What metrics and validation did the Employee Compensation Predictor achieve?">Salary Predictor metrics</button>
+          <button class="ai-chip" data-q="Compare the tech stacks across all 4 projects.">Compare all 4 tech stacks</button>
+        </div>
+
+        <div class="ai-chat-messages" id="aiChatMessages" aria-live="polite">
+          <div class="ai-msg bot">
+            Hi! I'm Vinay's Project Assistant. Pick a question above or ask about any of his four systems — <strong>KURAL-AVA</strong>, <strong>MentiScope</strong>, <strong>Compensation Predictor</strong>, or <strong>Stop Sign Vision</strong>.
+          </div>
+        </div>
+
+        <form class="ai-input-bar" id="aiChatForm">
+          <input type="text" id="aiChatInput" placeholder="Ask about architecture, tests, metrics, or tech stack..." autocomplete="off" required />
+          <button type="submit" class="pill-btn-dark" style="padding:11px 22px;">
+            <span>Ask</span><span>→</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOATING DOCK NAVBAR -->
+  <nav class="floating-dock-nav" id="dockNav">
+    <a href="index.html#hero" class="dock-home-icon" aria-label="Home">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+      </svg>
+    </a>
+    <div class="dock-links">
+      <a href="index.html" class="dock-link">Home</a>
+      <a href="#kural-ava" class="dock-link">Projects</a>
+      <a href="#project-ai" class="dock-link">Ask AI</a>
+    </div>
+    <a href="index.html#contact" class="dock-cta-btn">
+      <span class="dock-cta-slider">
+        <span>Contact me</span>
+        <span>Hello, it's me</span>
+      </span>
+    </a>
+  </nav>
+
+  <script>
+    (function() {
+      // 1. Category Filter
+      var filterBtns = document.querySelectorAll('.pf-btn');
+      var cards = document.querySelectorAll('.case-study-card');
+      filterBtns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          filterBtns.forEach(function(b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var filter = btn.getAttribute('data-filter');
+          cards.forEach(function(card) {
+            if (filter === 'all' || card.getAttribute('data-category') === filter) {
+              card.classList.remove('hidden-by-filter');
+            } else {
+              card.classList.add('hidden-by-filter');
+            }
+          });
+        });
+      });
+
+      // 2. Grounded Project AI Chatbot
+      var chatBox = document.getElementById('aiChatMessages');
+      var chatForm = document.getElementById('aiChatForm');
+      var chatInput = document.getElementById('aiChatInput');
+      var clearBtn = document.getElementById('aiClearBtn');
+
+      function appendMsg(html, role) {
+        var div = document.createElement('div');
+        div.className = 'ai-msg ' + role;
+        div.innerHTML = html;
+        chatBox.appendChild(div);
+        chatBox.scrollTop = chatBox.scrollHeight;
+      }
+
+      function getAnswer(q) {
+        var text = q.toLowerCase();
+
+        if (text.includes('kural') || text.includes('hallucination') || text.includes('bfsi') || text.includes('fsm') || text.includes('262') || text.includes('banking')) {
+          return '<strong>KURAL-AVA Banking Platform</strong> eliminates hallucinations by separating conversational parsing from execution: a deterministic <strong>Finite State Machine (FSM)</strong> in <strong>FastAPI</strong> controls every banking state (<code>AUTH_CONFIRMED → DISPATCH_TRANSFER</code>). Persistence uses <strong>SQLAlchemy 2.0 + Alembic</strong>, paired with a <strong>React 19 + TypeScript</strong> UI, and every invariant is backed by <strong>262 passing pytest specs</strong>.';
+        }
+
+        if (text.includes('mentiscope') || text.includes('chc') || text.includes('nirmaan') || text.includes('iitm') || text.includes('stimuli') || text.includes('cognitive')) {
+          return '<strong>MentiScope Assessment Engine</strong> was built during Vinay\'s AI Internship with <strong>Team MentiScope</strong> (incubated at <strong>NIRMAAN, IIT Madras</strong>). He engineered automated stimulus-generation modules grounded in the <strong>CHC psychometric framework (Gs/Gv-Sp)</strong>, processing <strong>5,000+ cognitive stimuli</strong> with normed <strong>14.2ms average reaction latency</strong>.';
+        }
+
+        if (text.includes('salary') || text.includes('compensation') || text.includes('regression') || text.includes('r2') || text.includes('rmse') || text.includes('shap')) {
+          return '<strong>Employee Compensation Predictor</strong> is an end-to-end <strong>Scikit-learn, Pandas, and NumPy</strong> regression pipeline using <strong>10-fold cross-validation</strong> and hyperparameter tuning. It achieved <strong>R² = 0.92</strong> and <strong>RMSE 0.042</strong>, with <strong>SHAP</strong> interpretability reports translating model outputs into transparent salary drivers.';
+        }
+
+        if (text.includes('stop') || text.includes('sign') || text.includes('vision') || text.includes('opencv') || text.includes('haar') || text.includes('fps')) {
+          return '<strong>Stop Sign Autonomous Classifier</strong> achieves <strong>60 FPS</strong> real-time inference using <strong>Python + OpenCV</strong> and <strong>Haar feature cascade detection</strong> (<strong>0.4ms</strong> detection time, <strong>99.4%</strong> target confidence). Preprocessing normalizes contrast and scale so decision boundaries hold across varied lighting.';
+        }
+
+        if (text.includes('compare') || text.includes('stack') || text.includes('all') || text.includes('4') || text.includes('tech')) {
+          return '<strong>Tech Stack Overview:</strong><br>• <strong>KURAL-AVA:</strong> FastAPI, React 19, TypeScript, SQLAlchemy 2.0, Alembic, pytest (262 tests)<br>• <strong>MentiScope:</strong> Python, CHC Framework (Gs/Gv-Sp), 5,000+ stimuli pipeline<br>• <strong>Salary Predictor:</strong> Scikit-learn, Pandas, NumPy, 10-Fold CV, SHAP<br>• <strong>Stop Sign Vision:</strong> Python, OpenCV, Haar Feature Cascades (60 FPS)';
+        }
+
+        if (text.includes('github') || text.includes('link') || text.includes('code') || text.includes('resume')) {
+          return 'You can inspect the repositories directly above:<br>• <a href="https://github.com/vnkrthk08/Kural-AVA" target="_blank" style="color:var(--accent);">KURAL-AVA (GitHub) ↗</a><br>• <a href="IITM_Internship_Offer_Mentiscope.pdf" target="_blank" style="color:var(--accent);">MentiScope IITM Selection Letter ↗</a><br>• <a href="https://github.com/vnkrthk08/Employee-Salary-Prediction" target="_blank" style="color:var(--accent);">Salary Predictor (GitHub) ↗</a><br>• <a href="https://github.com/vnkrthk08/Stop-Sign-Recognition-ML" target="_blank" style="color:var(--accent);">Stop Sign Vision (GitHub) ↗</a>';
+        }
+
+        return 'Great question! Ask me specifically about <strong>KURAL-AVA</strong> (FSM &amp; 262 pytest tests), <strong>MentiScope</strong> (CHC framework &amp; 5,000+ stimuli at IITM NIRMAAN), <strong>Employee Compensation Predictor</strong> (R² = 0.92 &amp; SHAP), or <strong>Stop Sign Vision</strong> (60 FPS OpenCV Haar cascade) — or click <em>"Compare all 4 tech stacks"</em> above.';
+      }
+
+      function handleQuestion(q) {
+        var trimmed = q.trim();
+        if (!trimmed) return;
+        appendMsg(trimmed.replace(/</g, '&lt;').replace(/>/g, '&gt;'), 'user');
+        setTimeout(function() {
+          appendMsg(getAnswer(trimmed), 'bot');
+        }, 180);
+      }
+
+      chatForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        handleQuestion(chatInput.value);
+        chatInput.value = '';
+      });
+
+      document.querySelectorAll('.ai-chip, .cs-ask-ai-btn').forEach(function(el) {
+        el.addEventListener('click', function() {
+          var q = el.getAttribute('data-q') || el.getAttribute('data-question');
+          if (el.classList.contains('cs-ask-ai-btn')) {
+            document.getElementById('project-ai').scrollIntoView({ behavior: 'smooth' });
+          }
+          handleQuestion(q);
+        });
+      });
+
+      clearBtn.addEventListener('click', function() {
+        chatBox.innerHTML = '<div class="ai-msg bot">Chat reset. Ask me anything about <strong>KURAL-AVA</strong>, <strong>MentiScope</strong>, <strong>Compensation Predictor</strong>, or <strong>Stop Sign Vision</strong>.</div>';
+      });
+    })();
+  </script>
+</body>
+
+</html>
