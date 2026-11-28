@@ -127,13 +127,13 @@
       <span class="section-kicker">/ Full Engineering Archive</span>
       <h1 class="section-title">Shipped <span class="orange">Systems &amp; Architecture</span></h1>
       <p class="section-subtitle">
-        Detailed technical breakdowns of my four core engineering projects — or ask the Project AI Assistant below for architecture trade-offs, test coverage, and stack specifics.
+        Detailed technical breakdowns of my six core engineering &amp; research systems, additional builds, and an interactive Project AI Assistant.
       </p>
 
       <div class="projects-filter-bar" role="tablist" aria-label="Filter projects by domain">
-        <button class="pf-btn active" data-filter="all">All Projects (4)</button>
+        <button class="pf-btn active" data-filter="all">All Projects (6)</button>
         <button class="pf-btn" data-filter="agentic">Agentic AI &amp; Full-Stack</button>
-        <button class="pf-btn" data-filter="research">Cognitive Research</button>
+        <button class="pf-btn" data-filter="research">Cognitive &amp; Biomedical Research</button>
         <button class="pf-btn" data-filter="ml-vision">ML &amp; Computer Vision</button>
       </div>
     </div>
@@ -143,50 +143,50 @@
   <section class="case-studies-stack">
     <div class="container" style="display:flex; flex-direction:column; gap:32px;">
 
-      <!-- 01: KURAL-AVA -->
+      <!-- 01: KURAL AVA -->
       <article id="kural-ava" class="case-study-card" data-category="agentic">
         <div class="project-mockup-frame">
           <div class="pmf-window-bar">
             <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
-            <span class="pmf-url-pill">kural-ava // banking-agent</span>
-            <span style="font-family:var(--font-mono); font-size:10px; color:#22c55e;">● 262/262 PASS</span>
+            <span class="pmf-url-pill">kural-ava // voice-banking-agent</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#22c55e;">● 259/259 PASS</span>
           </div>
           <div class="pmf-body">
             <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-              <span class="pmf-badge">FLAGSHIP · BFSI AGENT</span>
-              <span class="pmf-metric">Deterministic · <span>Zero Hallucination</span></span>
+              <span class="pmf-badge">VOICE AI SYSTEM</span>
+              <span class="pmf-metric">Fast-Path · <span>88ms (154x)</span></span>
             </div>
-            <div class="pmf-hero-title">KURAL-AVA</div>
+            <div class="pmf-hero-title">KURAL AVA</div>
             <div class="pmf-interactive-ui">
-              <div style="color:#60a5fa; margin-bottom:4px;">&gt; FSM_STATE: <span style="color:#4ade80;">AUTH_CONFIRMED</span></div>
-              <div style="color:#94a3b8;">&gt; ACTION: <span style="color:#facc15;">DISPATCH_TRANSFER</span> [₹50,000.00]</div>
-              <div style="color:#a78bfa; margin-top:4px;">✓ Invariants: 262 Pytest Specs Verified (100%)</div>
+              <div style="color:#60a5fa; margin-bottom:4px;">&gt; AUDIO: <span style="color:#4ade80;">16kHz PCM · AudioWorklet WS</span></div>
+              <div style="color:#94a3b8;">&gt; FSM_STATE: <span style="color:#facc15;">AUTH_CONFIRMED</span> · Sub-1.5s Budget</div>
+              <div style="color:#a78bfa; margin-top:4px;">✓ 259/259 Pytest Regression Specs Passing</div>
             </div>
           </div>
         </div>
 
         <div>
           <div class="cs-meta-row">
-            <span class="proj-cat">01 · Agentic AI &amp; Full-Stack</span>
-            <span class="proj-year">2026 · Shipped</span>
+            <span class="proj-cat">01 · Voice AI System</span>
+            <span class="proj-year">2026 · Working Prototype</span>
           </div>
-          <h2 class="cs-title">KURAL-AVA Banking Platform</h2>
+          <h2 class="cs-title">KURAL AVA</h2>
           <div class="cs-breakdown">
-            <p class="cs-point"><strong>Problem:</strong> Probabilistic LLMs cannot be trusted to improvise financial state transitions, beneficiary checks, or transaction limits in regulated BFSI environments.</p>
-            <p class="cs-point"><strong>Architecture:</strong> Built a deterministic Finite State Machine (FSM) orchestration layer in <strong>FastAPI</strong> backed by <strong>SQLAlchemy 2.0</strong> and <strong>Alembic</strong> migrations, paired with a typed <strong>React 19 + TypeScript</strong> frontend.</p>
-            <p class="cs-point"><strong>Verified Impact:</strong> <strong>262 automated pytest specs</strong> passing across boundary conditions, idempotency, and state-transition invariants — ensuring zero hallucinated financial actions.</p>
+            <p class="cs-point"><strong>Problem:</strong> In regulated banking, open-ended LLM agents risk hallucinating policies, leaking credentials, and suffering multi-second voice latencies and acoustic feedback loops during live phone calls.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Uses an "AI Understands, Deterministic Rules Decide" dual-layer architecture: browser <strong>AudioWorklet</strong> streams 16 kHz PCM over full-duplex <strong>WebSockets</strong> to Sarvam Saaras STT, while an authoritative <strong>Finite State Machine</strong> validates state transitions and returns pre-certified templates via streaming Sarvam Bulbul TTS.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> <strong>259/259</strong> automated Pytest regression tests passing; sub-1.5s voice latency budget; <strong>154x turn latency reduction</strong> (from 13.59s down to <strong>88ms</strong>) via local deterministic fast-path routing; zero TypeScript build errors across Vite production bundling.</p>
           </div>
           <div class="proj-tags-list">
+            <span class="proj-tag-item">Python</span>
             <span class="proj-tag-item">FastAPI</span>
-            <span class="proj-tag-item">React 19</span>
+            <span class="proj-tag-item">React</span>
             <span class="proj-tag-item">TypeScript</span>
-            <span class="proj-tag-item">SQLAlchemy 2.0</span>
-            <span class="proj-tag-item">Alembic</span>
-            <span class="proj-tag-item">pytest (262)</span>
+            <span class="proj-tag-item">WebSockets</span>
+            <span class="proj-tag-item">SQLAlchemy</span>
           </div>
           <div class="cs-actions">
-            <button class="cs-ask-ai-btn" data-question="How does KURAL-AVA prevent hallucinations in banking workflows?">Ask AI about KURAL-AVA →</button>
-            <a href="https://github.com/vnkrthk08/Kural-AVA" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
+            <button class="cs-ask-ai-btn" data-question="Why doesn't KURAL AVA allow the LLM to generate spoken replies directly?">Ask AI about KURAL AVA →</button>
+            <a href="https://github.com/vnkrthk08/AI-BANKING-AGENT.git" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
               <span>View on GitHub</span><span>↗</span>
             </a>
           </div>
@@ -218,19 +218,20 @@
         <div>
           <div class="cs-meta-row">
             <span class="proj-cat">02 · AI Cognitive Systems</span>
-            <span class="proj-year">2025 · Incubation</span>
+            <span class="proj-year">Jun 2026 – Present · IITM NIRMAAN</span>
           </div>
           <h2 class="cs-title">MentiScope Assessment Engine</h2>
           <div class="cs-breakdown">
             <p class="cs-point"><strong>Problem:</strong> Static psychometric batteries suffer from memorization bias and lack automated stimulus calibration across cognitive sub-domains.</p>
-            <p class="cs-point"><strong>Architecture:</strong> Engineered automated stimulus-generation modules as an AI Intern with <strong>Team MentiScope</strong> (incubated at <strong>NIRMAAN, IIT Madras</strong>), grounded in the Cattell-Horn-Carroll (<strong>CHC Gs/Gv-Sp</strong>) framework.</p>
-            <p class="cs-point"><strong>Verified Impact:</strong> Processed and calibrated <strong>5,000+ cognitive stimuli</strong> with normed <strong>14.2ms average reaction latency</strong> tracking.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Developed Python stimulus-generation modules grounded in the <strong>CHC psychometric framework (Gs/Gv-Sp)</strong>, contributed <strong>FastAPI + SQLAlchemy</strong> backend telemetry and session persistence, and integrated REST APIs with <strong>React + TypeScript</strong> components.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> Generates and processes <strong>5,000+ cognitive assessment-stimulus combinations in under 10 minutes</strong> with normed <strong>14.2ms average reaction latency</strong>.</p>
           </div>
           <div class="proj-tags-list">
             <span class="proj-tag-item">Python</span>
-            <span class="proj-tag-item">CHC Framework (Gs/Gv-Sp)</span>
-            <span class="proj-tag-item">Psychometrics</span>
-            <span class="proj-tag-item">IITM NIRMAAN</span>
+            <span class="proj-tag-item">FastAPI</span>
+            <span class="proj-tag-item">SQLAlchemy</span>
+            <span class="proj-tag-item">React + TypeScript</span>
+            <span class="proj-tag-item">CHC Framework</span>
           </div>
           <div class="cs-actions">
             <button class="cs-ask-ai-btn" data-question="Explain MentiScope's CHC framework and your role at IITM NIRMAAN.">Ask AI about MentiScope →</button>
@@ -266,20 +267,20 @@
         <div>
           <div class="cs-meta-row">
             <span class="proj-cat">03 · Machine Learning</span>
-            <span class="proj-year">2025 · Live</span>
+            <span class="proj-year">Jun – Jul 2025 · Live</span>
           </div>
-          <h2 class="cs-title">Employee Compensation Predictor</h2>
+          <h2 class="cs-title">Employee Salary Prediction</h2>
           <div class="cs-breakdown">
             <p class="cs-point"><strong>Problem:</strong> Compensation benchmarking often relies on opaque heuristics rather than reproducible, explainable statistical modeling.</p>
-            <p class="cs-point"><strong>Architecture:</strong> Built an end-to-end <strong>Scikit-learn</strong> regression pipeline with structured feature engineering, 10-fold cross-validation, hyperparameter tuning, and <strong>SHAP</strong> feature-attribution reports.</p>
-            <p class="cs-point"><strong>Verified Impact:</strong> Achieved <strong>R² = 0.92</strong> (92% variance explained) and <strong>RMSE 0.042</strong> with real-time parameter inference.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Developed an end-to-end <strong>Scikit-learn Random Forest</strong> regression workflow covering exploratory data analysis, preprocessing, feature engineering, 10-fold cross-validation, and an interactive <strong>Streamlit</strong> interface.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> Achieved <strong>R² = 0.92</strong> and <strong>RMSE 0.042</strong> with SHAP interpretability and real-time salary inference.</p>
           </div>
           <div class="proj-tags-list">
             <span class="proj-tag-item">Scikit-learn</span>
-            <span class="proj-tag-item">Pandas</span>
-            <span class="proj-tag-item">NumPy</span>
+            <span class="proj-tag-item">Random Forest</span>
+            <span class="proj-tag-item">Streamlit</span>
+            <span class="proj-tag-item">Pandas &amp; NumPy</span>
             <span class="proj-tag-item">SHAP</span>
-            <span class="proj-tag-item">10-Fold CV</span>
           </div>
           <div class="cs-actions">
             <button class="cs-ask-ai-btn" data-question="What metrics and validation did the Employee Compensation Predictor achieve?">Ask AI about Salary Predictor →</button>
@@ -315,22 +316,23 @@
         <div>
           <div class="cs-meta-row">
             <span class="proj-cat">04 · Computer Vision</span>
-            <span class="proj-year">2025 · Live</span>
+            <span class="proj-year">Dec 2025 · Live</span>
           </div>
-          <h2 class="cs-title">Stop Sign Autonomous Classifier</h2>
+          <h2 class="cs-title">Stop Sign Image Classifier</h2>
           <div class="cs-breakdown">
-            <p class="cs-point"><strong>Problem:</strong> Real-time traffic sign recognition must maintain low latency and stable decision boundaries across variable lighting, scale, and occlusion.</p>
-            <p class="cs-point"><strong>Architecture:</strong> Implemented a lightweight binary vision pipeline in <strong>Python + OpenCV</strong> using Haar feature cascade detection and contrast/scale preprocessing.</p>
-            <p class="cs-point"><strong>Verified Impact:</strong> Runs at <strong>60 FPS</strong> with <strong>0.4ms cascade detection</strong> and <strong>99.4% target confidence</strong> under varied lighting conditions.</p>
+            <p class="cs-point"><strong>Problem:</strong> Traffic sign recognition requires robust visual feature extraction and modular inference across variable lighting, scale, and occlusion.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Built a binary image-classification pipeline using <strong>PyTorch, TorchVision, OpenCV, and ResNet-18 transfer learning</strong>, covering preprocessing, augmentation, training, validation, and modular inference.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> Achieved <strong>99.4% target confidence</strong> and reviewed validation behaviour and model decision boundaries across edge conditions.</p>
           </div>
           <div class="proj-tags-list">
+            <span class="proj-tag-item">PyTorch</span>
+            <span class="proj-tag-item">TorchVision</span>
+            <span class="proj-tag-item">ResNet-18</span>
             <span class="proj-tag-item">OpenCV</span>
-            <span class="proj-tag-item">Haar Cascade</span>
-            <span class="proj-tag-item">Python</span>
-            <span class="proj-tag-item">60 FPS Inference</span>
+            <span class="proj-tag-item">Transfer Learning</span>
           </div>
           <div class="cs-actions">
-            <button class="cs-ask-ai-btn" data-question="How does the Stop Sign Autonomous Classifier achieve 60 FPS?">Ask AI about Stop Sign Vision →</button>
+            <button class="cs-ask-ai-btn" data-question="How does the Stop Sign Image Classifier use ResNet-18 transfer learning?">Ask AI about Stop Sign Classifier →</button>
             <a href="https://github.com/vnkrthk08/Stop-Sign-Recognition-ML" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
               <span>View on GitHub</span><span>↗</span>
             </a>
@@ -338,6 +340,166 @@
         </div>
       </article>
 
+      <!-- 05: Retinal Vessel Mask Sensitivity Analysis -->
+      <article id="retinal-sensitivity" class="case-study-card" data-category="research">
+        <div class="project-mockup-frame">
+          <div class="pmf-window-bar">
+            <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
+            <span class="pmf-url-pill">hrf-fundus // mask-sensitivity</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#38bdf8;">● 45 HRF IMAGES</span>
+          </div>
+          <div class="pmf-body">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <span class="pmf-badge">BIOMEDICAL CV</span>
+              <span class="pmf-metric">Perturbation · <span>1px / 2px Radii</span></span>
+            </div>
+            <div class="pmf-hero-title">Vessel Sensitivity</div>
+            <div class="pmf-interactive-ui">
+              <div style="color:#38bdf8; margin-bottom:4px;">&gt; OPS: <span style="color:#f8fafc;">Morphological Erosion &amp; Dilation</span></div>
+              <div style="color:#94a3b8;">&gt; METRICS: <span style="color:#4ade80;">Dice · IoU · Skeleton · Junctions</span></div>
+              <div style="color:#fbbf24; margin-top:4px;">✓ Exported Per-Image &amp; Summary CSVs + Plots</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cs-meta-row">
+            <span class="proj-cat">05 · Biomedical Image Analysis</span>
+            <span class="proj-year">2026 · Research</span>
+          </div>
+          <h2 class="cs-title">Retinal Vessel Mask Sensitivity Analysis</h2>
+          <div class="cs-breakdown">
+            <p class="cs-point"><strong>Problem:</strong> Small 1–2 pixel segmentation shifts in retinal fundus images can disproportionately distort downstream vascular biomarkers.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Built an analysis pipeline for <strong>45 images from the HRF fundus dataset</strong> using manual vessel annotations and field-of-view masks, generating controlled perturbations via <strong>morphological erosion and dilation</strong> at 1px and 2px radii.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> Evaluated <strong>Dice and IoU</strong> scores alongside vessel area, area fraction, skeleton pixels, connected components, endpoints, and junction clusters with automated CSV and plot exports.</p>
+          </div>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">Python</span>
+            <span class="proj-tag-item">scikit-image</span>
+            <span class="proj-tag-item">SciPy</span>
+            <span class="proj-tag-item">NumPy &amp; Pandas</span>
+            <span class="proj-tag-item">Matplotlib</span>
+          </div>
+          <div class="cs-actions">
+            <button class="cs-ask-ai-btn" data-question="Explain the Retinal Vessel Mask Sensitivity Analysis on HRF fundus images.">Ask AI about Vessel Sensitivity →</button>
+            <a href="https://github.com/vnkrthk08" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
+              <span>GitHub Profile</span><span>↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 06: Retinal Vascular Graph Stability Analysis -->
+      <article id="retinal-graph" class="case-study-card" data-category="research">
+        <div class="project-mockup-frame">
+          <div class="pmf-window-bar">
+            <div class="pmf-dots"><span class="pmf-dot r"></span><span class="pmf-dot y"></span><span class="pmf-dot g"></span></div>
+            <span class="pmf-url-pill">vascular-graph // topology</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:#a78bfa;">● 8-NEIGHBOUR GRAPH</span>
+          </div>
+          <div class="pmf-body">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <span class="pmf-badge">GRAPH TOPOLOGY</span>
+              <span class="pmf-metric">NetworkX · <span>GraphML Export</span></span>
+            </div>
+            <div class="pmf-hero-title">Vascular Graph</div>
+            <div class="pmf-interactive-ui">
+              <div style="color:#a78bfa; margin-bottom:4px;">&gt; PIPELINE: <span style="color:#f8fafc;">Skeleton → 8-Neighbour Graph</span></div>
+              <div style="color:#94a3b8;">&gt; FEATURES: <span style="color:#4ade80;">Tortuosity · Branch Length · Diameter</span></div>
+              <div style="color:#38bdf8; margin-top:4px;">✓ Stability Plots + Optional CHASE_DB1 Support</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cs-meta-row">
+            <span class="proj-cat">06 · Graph Topology Research</span>
+            <span class="proj-year">2026 · Research</span>
+          </div>
+          <h2 class="cs-title">Retinal Vascular Graph Stability Analysis</h2>
+          <div class="cs-breakdown">
+            <p class="cs-point"><strong>Problem:</strong> Pixel-level metrics alone miss topological breaks in vessel connectivity, branching structure, and tortuosity.</p>
+            <p class="cs-point"><strong>Architecture:</strong> Converted vessel masks into skeletons and <strong>8-neighbour NetworkX graphs</strong>, organizing paths into branch-level structures and extracting endpoints, junctions, connected components, branch length, tortuosity, and diameter via <strong>distance transforms</strong>.</p>
+            <p class="cs-point"><strong>Verified Impact:</strong> Compared graph features across original and perturbed masks with <strong>GraphML export</strong>, branch-level &amp; per-image CSV outputs, stability plots, and optional <strong>CHASE_DB1</strong> support.</p>
+          </div>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">NetworkX</span>
+            <span class="proj-tag-item">SciPy</span>
+            <span class="proj-tag-item">scikit-image</span>
+            <span class="proj-tag-item">GraphML</span>
+            <span class="proj-tag-item">Distance Transforms</span>
+          </div>
+          <div class="cs-actions">
+            <button class="cs-ask-ai-btn" data-question="How does the Retinal Vascular Graph Stability Analysis extract tortuosity and diameter?">Ask AI about Vascular Graph →</button>
+            <a href="https://github.com/vnkrthk08" target="_blank" class="pill-btn-dark" style="padding:10px 20px; font-size:13px;">
+              <span>GitHub Profile</span><span>↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- MORE BUILDS (4 ADDITIONAL PROJECTS) -->
+  <section class="more-builds-section">
+    <div class="container">
+      <span class="section-kicker">/ More Builds</span>
+      <h2 class="section-title" style="font-size:clamp(26px,3vw,38px); margin-bottom:24px;">Additional <span class="orange">Engineering &amp; ML Work</span></h2>
+      <div class="more-builds-grid">
+        <div class="more-build-card">
+          <div class="mb-top">
+            <span class="proj-cat">Java Web App · 2025</span>
+          </div>
+          <h3 class="mb-title">Online Library Management System</h3>
+          <p class="mb-desc">Full-stack Java web application using Servlets, JSP, and JDBC with MySQL-backed library records and issue/return workflows.</p>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">Java</span>
+            <span class="proj-tag-item">Servlets &amp; JSP</span>
+            <span class="proj-tag-item">JDBC</span>
+            <span class="proj-tag-item">MySQL</span>
+          </div>
+        </div>
+
+        <div class="more-build-card">
+          <div class="mb-top">
+            <span class="proj-cat">ML Forecasting</span>
+          </div>
+          <h3 class="mb-title">Bike Sharing Demand Forecast</h3>
+          <p class="mb-desc">Regression-based hourly rental-demand forecasting workflow using temporal and weather features with Random Forest and Gradient Boosting.</p>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">Random Forest</span>
+            <span class="proj-tag-item">Gradient Boosting</span>
+            <span class="proj-tag-item">Python</span>
+          </div>
+        </div>
+
+        <div class="more-build-card">
+          <div class="mb-top">
+            <span class="proj-cat">Classification ML</span>
+          </div>
+          <h3 class="mb-title">Iris Classification ML Model</h3>
+          <p class="mb-desc">Comparative study of KNN, SVM, and Decision Tree classifiers on the Iris dataset with model evaluation and feature visualizations.</p>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">KNN · SVM</span>
+            <span class="proj-tag-item">Decision Tree</span>
+            <span class="proj-tag-item">Scikit-learn</span>
+          </div>
+        </div>
+
+        <div class="more-build-card">
+          <div class="mb-top">
+            <span class="proj-cat">Full-Stack Web</span>
+          </div>
+          <h3 class="mb-title">Breath of Life</h3>
+          <p class="mb-desc">Respiratory-system educational web application powered by a Node.js REST API and responsive JavaScript frontend.</p>
+          <div class="proj-tags-list">
+            <span class="proj-tag-item">Node.js</span>
+            <span class="proj-tag-item">REST API</span>
+            <span class="proj-tag-item">JavaScript</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -348,7 +510,7 @@
         <span class="section-kicker">/ Interactive Assistant</span>
         <h2 class="section-title">Ask <span class="orange">Project AI</span></h2>
         <p class="section-subtitle" style="margin:0 auto;">
-          Ask anything about architecture choices, verified test metrics, or tech stacks across Vinay's four projects.
+          Ask anything about architecture choices, verified metrics, or tech stacks across all six flagship systems and additional builds.
         </p>
       </div>
 
@@ -358,22 +520,22 @@
             <span class="status-dot-green"></span>
             <div>
               <div class="ai-header-title">Vinay's Project AI Assistant</div>
-              <div class="ai-header-sub">Grounded in KURAL-AVA · MentiScope · Salary Predictor · Stop Sign Vision</div>
+              <div class="ai-header-sub">Grounded in KURAL-AVA · MentiScope · Retinal Research · Salary Predictor · Stop Sign · More Builds</div>
             </div>
           </div>
           <button class="ai-clear-btn" id="aiClearBtn">Reset chat</button>
         </div>
 
         <div class="ai-quick-chips">
-          <button class="ai-chip" data-q="How does KURAL-AVA prevent hallucinations in banking workflows?">How does KURAL-AVA prevent hallucinations?</button>
+          <button class="ai-chip" data-q="How does KURAL-AVA prevent hallucinations in banking workflows?">KURAL-AVA &amp; Redaction</button>
           <button class="ai-chip" data-q="Explain MentiScope's CHC framework and your role at IITM NIRMAAN.">MentiScope &amp; IITM NIRMAAN</button>
-          <button class="ai-chip" data-q="What metrics and validation did the Employee Compensation Predictor achieve?">Salary Predictor metrics</button>
-          <button class="ai-chip" data-q="Compare the tech stacks across all 4 projects.">Compare all 4 tech stacks</button>
+          <button class="ai-chip" data-q="How does the Retinal Vascular Graph Stability Analysis extract tortuosity and diameter?">Retinal Graph Research</button>
+          <button class="ai-chip" data-q="Compare the tech stacks across all 6 flagship projects.">Compare all 6 tech stacks</button>
         </div>
 
         <div class="ai-chat-messages" id="aiChatMessages" aria-live="polite">
           <div class="ai-msg bot">
-            Hi! I'm Vinay's Project Assistant. Pick a question above or ask about any of his four systems — <strong>KURAL-AVA</strong>, <strong>MentiScope</strong>, <strong>Compensation Predictor</strong>, or <strong>Stop Sign Vision</strong>.
+            Hi! I'm Vinay's Project Assistant. Pick a question above or ask about any of his six core systems — <strong>KURAL-AVA</strong>, <strong>MentiScope</strong>, <strong>Salary Prediction</strong>, <strong>Stop Sign Classifier</strong>, <strong>Retinal Mask Sensitivity</strong>, or <strong>Vascular Graph Stability</strong> — plus his Java &amp; ML builds.
           </div>
         </div>
 
@@ -445,8 +607,14 @@
       function getAnswer(q) {
         var text = q.toLowerCase();
 
-        if (text.includes('kural') || text.includes('hallucination') || text.includes('bfsi') || text.includes('fsm') || text.includes('262') || text.includes('banking')) {
-          return '<strong>KURAL-AVA Banking Platform</strong> eliminates hallucinations by separating conversational parsing from execution: a deterministic <strong>Finite State Machine (FSM)</strong> in <strong>FastAPI</strong> controls every banking state (<code>AUTH_CONFIRMED → DISPATCH_TRANSFER</code>). Persistence uses <strong>SQLAlchemy 2.0 + Alembic</strong>, paired with a <strong>React 19 + TypeScript</strong> UI, and every invariant is backed by <strong>262 passing pytest specs</strong>.';
+        if (text.includes('kural') || text.includes('ava') || text.includes('hallucination') || text.includes('bfsi') || text.includes('fsm') || text.includes('259') || text.includes('262') || text.includes('banking') || text.includes('voice') || text.includes('latency') || text.includes('echo') || text.includes('audioworklet') || text.includes('sarvam')) {
+          if (text.includes('latency') || text.includes('88ms') || text.includes('fast') || text.includes('speed') || text.includes('stream')) {
+            return '<strong>KURAL AVA Low-Latency Pipeline:</strong> It bypasses chunked file uploads by streaming raw <strong>16 kHz mono PCM</strong> frames continuously over ASGI WebSockets via a browser <strong>AudioWorkletNode</strong> to <strong>Sarvam Saaras STT</strong>. High-confidence core replies (like "yes", "no", and "stop") hit a deterministic fast-path resolving in under 1 ms — cutting turn latency <strong>154x</strong> (from 13.59s down to <strong>88ms</strong>), well within the sub-1.5s budget.';
+          }
+          if (text.includes('echo') || text.includes('hardest') || text.includes('challenge') || text.includes('noise') || text.includes('barge') || text.includes('rms')) {
+            return '<strong>Hardest Voice Engineering Challenge:</strong> Laptop speaker bleed caused acoustic echo feedback into the microphone (triggering false barge-in), while ambient noise caused neural ASR models to hallucinate phantom phrases ("Thanks, wonderful"). Vinay solved this with <strong>acoustic gating</strong> and an <strong>RMS silence threshold (&lt;0.005)</strong> in the AudioWorklet, server-side hallucination token suppression, and thread-safe WebSocket concurrency locks.';
+          }
+          return '<strong>KURAL AVA</strong> enforces an <em>"AI Understands, Deterministic Rules Decide"</em> dual-layer architecture: the LLM is restricted strictly to advisory intent parsing, while an authoritative <strong>Finite State Machine (FSM)</strong> in <strong>FastAPI + SQLAlchemy</strong> validates state transitions and serves pre-certified banking templates via <strong>Sarvam Bulbul TTS</strong> — backed by <strong>259/259 passing Pytest regression tests</strong>.';
         }
 
         if (text.includes('mentiscope') || text.includes('chc') || text.includes('nirmaan') || text.includes('iitm') || text.includes('stimuli') || text.includes('cognitive')) {
