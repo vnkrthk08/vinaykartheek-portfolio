@@ -618,26 +618,38 @@
         }
 
         if (text.includes('mentiscope') || text.includes('chc') || text.includes('nirmaan') || text.includes('iitm') || text.includes('stimuli') || text.includes('cognitive')) {
-          return '<strong>MentiScope Assessment Engine</strong> was built during Vinay\'s AI Internship with <strong>Team MentiScope</strong> (incubated at <strong>NIRMAAN, IIT Madras</strong>). He engineered automated stimulus-generation modules grounded in the <strong>CHC psychometric framework (Gs/Gv-Sp)</strong>, processing <strong>5,000+ cognitive stimuli</strong> with normed <strong>14.2ms average reaction latency</strong>.';
+          return '<strong>MentiScope Assessment Engine</strong> (Jun 2026 – Present, <strong>IITM NIRMAAN ecosystem</strong>): Vinay developed Python modules generating and processing <strong>5,000+ cognitive assessment-stimulus combinations in under 10 minutes</strong> under the <strong>CHC framework (Gs/Gv-Sp)</strong>, plus FastAPI/SQLAlchemy telemetry components and React/TypeScript REST integrations.';
         }
 
-        if (text.includes('salary') || text.includes('compensation') || text.includes('regression') || text.includes('r2') || text.includes('rmse') || text.includes('shap')) {
-          return '<strong>Employee Compensation Predictor</strong> is an end-to-end <strong>Scikit-learn, Pandas, and NumPy</strong> regression pipeline using <strong>10-fold cross-validation</strong> and hyperparameter tuning. It achieved <strong>R² = 0.92</strong> and <strong>RMSE 0.042</strong>, with <strong>SHAP</strong> interpretability reports translating model outputs into transparent salary drivers.';
+        if (text.includes('vessel') || text.includes('sensitivity') || text.includes('hrf') || text.includes('dice') || text.includes('iou') || text.includes('erosion')) {
+          return '<strong>Retinal Vessel Mask Sensitivity Analysis (2026)</strong> evaluates <strong>45 HRF fundus images</strong> by applying controlled 1px and 2px morphological erosion/dilation perturbations to manual vessel masks. It measures <strong>Dice &amp; IoU</strong>, vessel area, skeleton pixels, endpoints, and junction clusters using <strong>Python, NumPy, SciPy, scikit-image, Pandas, and Matplotlib</strong>.';
         }
 
-        if (text.includes('stop') || text.includes('sign') || text.includes('vision') || text.includes('opencv') || text.includes('haar') || text.includes('fps')) {
-          return '<strong>Stop Sign Autonomous Classifier</strong> achieves <strong>60 FPS</strong> real-time inference using <strong>Python + OpenCV</strong> and <strong>Haar feature cascade detection</strong> (<strong>0.4ms</strong> detection time, <strong>99.4%</strong> target confidence). Preprocessing normalizes contrast and scale so decision boundaries hold across varied lighting.';
+        if (text.includes('graph') || text.includes('vascular') || text.includes('tortuosity') || text.includes('diameter') || text.includes('networkx') || text.includes('chase')) {
+          return '<strong>Retinal Vascular Graph Stability Analysis (2026)</strong> converts vessel masks into skeletons and <strong>8-neighbour NetworkX graphs</strong>, extracting endpoints, junctions, branch length, tortuosity, and vessel diameter via <strong>distance transforms</strong>. It compares original vs. perturbed masks with <strong>GraphML export</strong>, CSV outputs, stability plots, and optional <strong>CHASE_DB1</strong> support.';
         }
 
-        if (text.includes('compare') || text.includes('stack') || text.includes('all') || text.includes('4') || text.includes('tech')) {
-          return '<strong>Tech Stack Overview:</strong><br>• <strong>KURAL-AVA:</strong> FastAPI, React 19, TypeScript, SQLAlchemy 2.0, Alembic, pytest (262 tests)<br>• <strong>MentiScope:</strong> Python, CHC Framework (Gs/Gv-Sp), 5,000+ stimuli pipeline<br>• <strong>Salary Predictor:</strong> Scikit-learn, Pandas, NumPy, 10-Fold CV, SHAP<br>• <strong>Stop Sign Vision:</strong> Python, OpenCV, Haar Feature Cascades (60 FPS)';
+        if (text.includes('salary') || text.includes('compensation') || text.includes('regression') || text.includes('r2') || text.includes('rmse') || text.includes('shap') || text.includes('streamlit')) {
+          return '<strong>Employee Salary Prediction (Jun – Jul 2025)</strong> is an end-to-end <strong>Scikit-learn Random Forest</strong> regression workflow with EDA, feature engineering, 10-fold CV, <strong>SHAP</strong> interpretability, and an interactive <strong>Streamlit</strong> UI — achieving <strong>R² = 0.92</strong> and <strong>RMSE 0.042</strong>.';
+        }
+
+        if (text.includes('stop') || text.includes('sign') || text.includes('resnet') || text.includes('pytorch') || text.includes('torchvision') || text.includes('transfer')) {
+          return '<strong>Stop Sign Image Classifier (Dec 2025)</strong> is a binary image-classification pipeline built with <strong>PyTorch, TorchVision, OpenCV, and ResNet-18 transfer learning</strong>, covering preprocessing, augmentation, training, validation, and modular inference (<strong>99.4%</strong> confidence).';
+        }
+
+        if (text.includes('library') || text.includes('bike') || text.includes('iris') || text.includes('breath') || text.includes('more') || text.includes('java')) {
+          return '<strong>Additional Builds:</strong><br>• <strong>Online Library Management System:</strong> Java, Servlets, JSP, JDBC, MySQL<br>• <strong>Bike Sharing Demand Forecast:</strong> Random Forest &amp; Gradient Boosting<br>• <strong>Iris Classification ML Model:</strong> KNN, SVM &amp; Decision Tree comparison<br>• <strong>Breath of Life:</strong> Node.js REST API &amp; responsive JavaScript frontend';
+        }
+
+        if (text.includes('compare') || text.includes('stack') || text.includes('all') || text.includes('6') || text.includes('tech')) {
+          return '<strong>Tech Stack Overview (6 Flagship Systems):</strong><br>• <strong>KURAL-AVA:</strong> FastAPI, React 19, TypeScript, SQLAlchemy 2.0, Alembic, pytest (262)<br>• <strong>MentiScope:</strong> Python, FastAPI, SQLAlchemy, React/TypeScript, CHC (Gs/Gv-Sp)<br>• <strong>Salary Prediction:</strong> Scikit-learn, Random Forest, Streamlit, Pandas, NumPy, SHAP<br>• <strong>Stop Sign Classifier:</strong> PyTorch, TorchVision, ResNet-18, OpenCV<br>• <strong>Retinal Sensitivity:</strong> Python, scikit-image, SciPy, NumPy, Pandas, Matplotlib<br>• <strong>Vascular Graph Stability:</strong> NetworkX, SciPy, scikit-image, GraphML';
         }
 
         if (text.includes('github') || text.includes('link') || text.includes('code') || text.includes('resume')) {
-          return 'You can inspect the repositories directly above:<br>• <a href="https://github.com/vnkrthk08/Kural-AVA" target="_blank" style="color:var(--accent);">KURAL-AVA (GitHub) ↗</a><br>• <a href="IITM_Internship_Offer_Mentiscope.pdf" target="_blank" style="color:var(--accent);">MentiScope IITM Selection Letter ↗</a><br>• <a href="https://github.com/vnkrthk08/Employee-Salary-Prediction" target="_blank" style="color:var(--accent);">Salary Predictor (GitHub) ↗</a><br>• <a href="https://github.com/vnkrthk08/Stop-Sign-Recognition-ML" target="_blank" style="color:var(--accent);">Stop Sign Vision (GitHub) ↗</a>';
+          return 'You can inspect the repositories directly above:<br>• <a href="https://github.com/vnkrthk08/Kural-AVA" target="_blank" style="color:var(--accent);">KURAL-AVA (GitHub) ↗</a><br>• <a href="IITM_Internship_Offer_Mentiscope.pdf" target="_blank" style="color:var(--accent);">MentiScope IITM Selection Letter ↗</a><br>• <a href="https://github.com/vnkrthk08/Employee-Salary-Prediction" target="_blank" style="color:var(--accent);">Salary Prediction (GitHub) ↗</a><br>• <a href="https://github.com/vnkrthk08/Stop-Sign-Recognition-ML" target="_blank" style="color:var(--accent);">Stop Sign Classifier (GitHub) ↗</a>';
         }
 
-        return 'Great question! Ask me specifically about <strong>KURAL-AVA</strong> (FSM &amp; 262 pytest tests), <strong>MentiScope</strong> (CHC framework &amp; 5,000+ stimuli at IITM NIRMAAN), <strong>Employee Compensation Predictor</strong> (R² = 0.92 &amp; SHAP), or <strong>Stop Sign Vision</strong> (60 FPS OpenCV Haar cascade) — or click <em>"Compare all 4 tech stacks"</em> above.';
+        return 'Great question! Ask me about <strong>KURAL-AVA</strong>, <strong>MentiScope</strong>, <strong>Salary Prediction</strong>, <strong>Stop Sign Classifier</strong>, <strong>Retinal Vessel Sensitivity</strong>, <strong>Vascular Graph Stability</strong>, or his <strong>Additional Builds</strong> (Java Library System, Bike Forecast, Iris ML, Breath of Life).';
       }
 
       function handleQuestion(q) {
