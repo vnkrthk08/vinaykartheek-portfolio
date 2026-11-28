@@ -363,11 +363,12 @@
         metrics: [
           'Implemented full-stack codebase; Individual Contribution vs Team Scope: Not specified.',
           'Verified Impact / Metrics & local runtime/build/test verification in this session: Not specified (not executed here, and server/package.json has no test script configured).',
-          'Live/Demo URL: Not specified (.env.example configures local dev ports only; no deployed URL found).'
+          'Live Demo: https://srmist-hba.vercel.app/'
         ],
         stack: ['React', 'Vite', 'Node.js', 'Express', 'MySQL', 'Socket.IO'],
         links: [
-          { label: 'GitHub – SmartHallBookingApp_V3', url: 'https://github.com/vnkrthk08/SmartHallBookingApp_V3' }
+          { label: 'Live Demo', url: 'https://srmist-hba.vercel.app/' },
+          { label: 'GitHub – SRM_SmartHallBookingApp', url: 'https://github.com/vnkrthk08/SRM_SmartHallBookingApp' }
         ],
         qa: [
           { q: 'How does Smart Hall Booking prevent double-booking or scheduling conflicts?', a: 'Before inserting a booking, createBooking queries MySQL for any Confirmed or Pending booking on the same V_ID and Book_Date where Start_Time < stop_time AND Stop_Time > start_time, returning HTTP 409 with the conflicting booking\'s details if found. The same overlap check runs during approveBooking when an admin reallocates a special-request booking to a specific venue, and /api/bookings/alternatives suggests up to 3 free venues or 3 upcoming free dates within 14 days.' },
