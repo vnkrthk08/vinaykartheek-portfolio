@@ -243,46 +243,46 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const previewData = [
       {
-        termTitle: 'kural-ava-fsm // inspect',
-        badge: 'DETERMINISTIC FSM AGENT',
+        termTitle: 'kural-ava / fsm-engine',
+        badge: 'Deterministic FSM Agent',
         heading: 'KURAL-AVA Banking Engine',
-        code: `// Finite State Machine Invariants\nstate: <span class="hl-g">AUTH_CONFIRMED</span>\nintent: <span class="hl-b">DISPATCH_TRANSFER</span>\nsafety_guard: <span class="hl-g">STRICT_DETERMINISTIC</span>\ntests_passing: <span class="hl-c">262 / 262 verified</span>\ntelemetry: <span class="hl-g">0ms hallucination risk</span>`,
-        stack: 'FastAPI · React 19 · TS 5.8'
+        code: `<span class="hl-muted">// State Transition Spec</span>\n<span class="hl-key">state:</span> <span class="hl-val">AUTH_CONFIRMED</span>\n<span class="hl-key">intent:</span> <span class="hl-val">DISPATCH_TRANSFER</span>\n<span class="hl-key">guard:</span> <span class="hl-accent">explicit_fsm_rules</span>\n<span class="hl-key">tests:</span> <span class="hl-val">262 / 262 passing</span>\n<span class="hl-key">fallback:</span> <span class="hl-val">human_handoff</span>`,
+        stack: 'FastAPI · React 19 · TypeScript 5.8'
       },
       {
-        termTitle: 'retinal-topology // networkx',
-        badge: 'BIOMEDICAL VISION & GRAPH AI',
+        termTitle: 'retinal-topology / graph-pipeline',
+        badge: 'Biomedical Vision & Graph AI',
         heading: 'Vascular Network Stability',
-        code: `// Graph Laplacian Perturbation\nnodes: <span class="hl-b">1,420 bifurcations</span>\nedges: <span class="hl-b">2,110 vessels</span>\nalgorithm: <span class="hl-g">Haar + Spectral Cluster</span>\nrobustness: <span class="hl-c">0.94 topological stability</span>\ninference: <span class="hl-g">real-time OpenCV pipeline</span>`,
+        code: `<span class="hl-muted">// Graph Laplacian Perturbation</span>\n<span class="hl-key">nodes:</span> <span class="hl-val">1,420 bifurcations</span>\n<span class="hl-key">edges:</span> <span class="hl-val">2,110 vessel segments</span>\n<span class="hl-key">method:</span> <span class="hl-accent">Haar + spectral clustering</span>\n<span class="hl-key">stability:</span> <span class="hl-val">0.94 robustness score</span>\n<span class="hl-key">pipeline:</span> <span class="hl-val">OpenCV + NetworkX</span>`,
         stack: 'OpenCV · NetworkX · ResNet-18'
       },
       {
-        termTitle: 'fullstack-architecture // docker',
-        badge: 'SCALABLE RELATIONAL BACKEND',
+        termTitle: 'fullstack-api / relational-core',
+        badge: 'Scalable Relational Backend',
         heading: 'High-Throughput Web Engine',
-        code: `// Relational Schema & ORM Model\nengine: <span class="hl-b">SQLAlchemy 2.0 Async</span>\nmigrations: <span class="hl-g">Alembic Versioned</span>\nauth: <span class="hl-c">JWT + Role-Based Access</span>\nfrontend: <span class="hl-g">React 19 Concurrent</span>\nstatus: <span class="hl-b">Strict OpenAPI 3.1 Spec</span>`,
+        code: `<span class="hl-muted">// API & Persistence Layer</span>\n<span class="hl-key">orm:</span> <span class="hl-val">SQLAlchemy 2.0 Async</span>\n<span class="hl-key">migrations:</span> <span class="hl-val">Alembic versioned</span>\n<span class="hl-key">auth:</span> <span class="hl-accent">JWT + role-based access</span>\n<span class="hl-key">frontend:</span> <span class="hl-val">React 19 concurrent UI</span>\n<span class="hl-key">contract:</span> <span class="hl-val">OpenAPI 3.1 schema</span>`,
         stack: 'React 19 · TypeScript · Node.js'
       },
       {
-        termTitle: 'mentiscope-iitm // cognitive',
-        badge: 'NIRMAAN IIT MADRAS INCUBATED',
+        termTitle: 'mentiscope-iitm / assessment',
+        badge: 'Nirmaan IIT Madras Incubated',
         heading: 'CHC Psychometric Platform',
-        code: `// Clinical Cognitive Stimulus Pipeline\nframework: <span class="hl-c">CHC Theory (Gs/Gv-Sp)</span>\ncombinations: <span class="hl-g">5,000+ stimuli generated</span>\nlatency: <span class="hl-b">&lt; 18ms per interaction</span>\nvalidation: <span class="hl-g">Report v4.57.0 Verified</span>\nincubation: <span class="hl-c">NIRMAAN, IIT Madras</span>`,
+        code: `<span class="hl-muted">// Cognitive Stimulus Engine</span>\n<span class="hl-key">model:</span> <span class="hl-val">CHC Theory (Gs / Gv-Sp)</span>\n<span class="hl-key">stimuli:</span> <span class="hl-val">5,000+ combinations</span>\n<span class="hl-key">latency:</span> <span class="hl-accent">&lt; 18ms per interaction</span>\n<span class="hl-key">release:</span> <span class="hl-val">Report v4.57.0 verified</span>\n<span class="hl-key">cohort:</span> <span class="hl-val">NIRMAAN, IIT Madras</span>`,
         stack: 'Python · Psychometrics · Data'
       },
       {
-        termTitle: 'regression-pipeline // scikit',
-        badge: 'PREDICTIVE COMPENSATION ML',
+        termTitle: 'compensation-ml / cross-val',
+        badge: 'Predictive Compensation ML',
         heading: 'Salary Regression Model',
-        code: `// K-Fold Cross-Validation Matrix\nmodel: <span class="hl-g">Ensemble Gradient Regressor</span>\nmetric_r2: <span class="hl-c">0.92 cross-validation</span>\nfeatures: <span class="hl-b">Engineered Experience & Level</span>\ninterpretability: <span class="hl-g">SHAP Feature Insights</span>\nlatency: <span class="hl-b">4ms batch scoring</span>`,
+        code: `<span class="hl-muted">// K-Fold Cross-Validation</span>\n<span class="hl-key">estimator:</span> <span class="hl-val">Gradient Boosted Regressor</span>\n<span class="hl-key">score_r2:</span> <span class="hl-accent">0.92 cross-validation</span>\n<span class="hl-key">features:</span> <span class="hl-val">experience, role, level</span>\n<span class="hl-key">explain:</span> <span class="hl-val">SHAP feature attribution</span>\n<span class="hl-key">scoring:</span> <span class="hl-val">4ms batch inference</span>`,
         stack: 'Scikit-learn · Pandas · NumPy'
       },
       {
-        termTitle: 'pytest-suite // verification',
-        badge: 'TEST-DRIVEN PRECISION',
+        termTitle: 'pytest / test-runner',
+        badge: 'Automated Test Suite',
         heading: '262 Tests Passing Suite',
-        code: `// Pytest Verification Telemetry\ntests_collected: <span class="hl-c">262 items</span>\nstatus: <span class="hl-g">262 passed in 1.42s (100%)</span>\ncoverage: <span class="hl-g">96% branch coverage</span>\nfail_fast: <span class="hl-b">Strict Invariant Asserts</span>\ndefense: <span class="hl-c">Deterministic Error Fallbacks</span>`,
-        stack: 'pytest · CI/CD · TDD Engineering'
+        code: `<span class="hl-muted">$ pytest -q</span>\n<span class="hl-key">collected:</span> <span class="hl-val">262 items</span>\n<span class="hl-key">result:</span> <span class="hl-accent">262 passed in 1.42s</span>\n<span class="hl-key">coverage:</span> <span class="hl-val">96% branch coverage</span>\n<span class="hl-key">scope:</span> <span class="hl-val">FSM transitions &amp; auth guards</span>\n<span class="hl-key">ci_gate:</span> <span class="hl-val">fail-fast on regression</span>`,
+        stack: 'pytest · GitHub Actions · TDD'
       }
     ];
 
