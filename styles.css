@@ -339,7 +339,7 @@ button, input, textarea {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: stretch;
-  gap: clamp(16px, 2.5vw, 44px);
+  gap: clamp(18px, 2.2vw, 36px);
   width: 100%;
   max-width: 100%;
 }
@@ -356,13 +356,13 @@ button, input, textarea {
 .hero-col-left {
   align-items: flex-start;
   text-align: left;
-  padding-left: clamp(10px, 2vw, 40px);
+  padding-left: 0;
 }
 
 .hero-col-right {
   align-items: flex-end;
   text-align: right;
-  padding-right: clamp(10px, 2vw, 40px);
+  padding-right: 0;
 }
 
 .hero-kicker-pill {
@@ -385,7 +385,7 @@ button, input, textarea {
 /* Unified font-size for both VINAY and KARTHEEK - identical cap height & scale */
 .hero-giant-title {
   font-family: var(--font-heading);
-  font-size: clamp(38px, 5.6vw, 98px);
+  font-size: clamp(34px, 4.7vw, 82px);
   font-weight: 700;
   line-height: 0.95;
   letter-spacing: 0.02em;
@@ -402,7 +402,7 @@ button, input, textarea {
   justify-content: flex-end;
   text-align: right;
   width: 100%;
-  padding-right: clamp(10px, 2vw, 36px); /* Brings VINAY a bit to the right towards the image */
+  padding-right: 0;
 }
 
 /* Distinct space between initial 'B' and 'VINAY' to eliminate crowding and fill empty space */
@@ -419,7 +419,7 @@ button, input, textarea {
   justify-content: flex-start;
   text-align: left;
   width: 100%;
-  padding-left: clamp(10px, 2vw, 36px); /* Mirrored balance for KARTHEEK */
+  padding-left: 0;
 }
 
 /* Enlarged Hero Portrait Card */

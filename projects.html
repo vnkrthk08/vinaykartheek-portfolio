@@ -149,11 +149,11 @@
       </div>
       <h1 class="section-title">Featured <span class="orange">Systems &amp; Research</span></h1>
       <p class="section-subtitle">
-        Seven primary engineering projects across agentic AI, cognitive platforms, full-stack workflows, medical-imaging research, and machine learning. Expand any showcase for architecture, verified metrics, and interview Q&amp;As.
+        Eight primary engineering projects across agentic AI, cognitive platforms, full-stack workflows, medical-imaging &amp; agricultural research, and machine learning. Expand any showcase for architecture, verified metrics, and interview Q&amp;As.
       </p>
 
       <div class="projects-filter-bar" role="tablist" aria-label="Filter featured projects">
-        <button class="pf-btn active" data-filter="all">All Featured (7)</button>
+        <button class="pf-btn active" data-filter="all">All Featured (8)</button>
         <button class="pf-btn" data-filter="ai">AI &amp; Agents</button>
         <button class="pf-btn" data-filter="fullstack">Full-Stack &amp; Workflows</button>
         <button class="pf-btn" data-filter="ml">Machine Learning</button>
@@ -204,7 +204,7 @@
             <span class="status-dot-green"></span>
             <div>
               <div class="ai-header-title">Vinay's Project AI Assistant</div>
-              <div class="ai-header-sub">KURAL–AVA · MentiScope · Haat · Smart Hall Booking · Retinal Research · Bike Forecast · Churn</div>
+              <div class="ai-header-sub">KURAL–AVA · MentiScope · Haat · Smart Hall Booking · Retinal Research · Bike Forecast · Churn · Wheat Biomass</div>
             </div>
           </div>
           <button class="ai-clear-btn" id="aiClearBtn">Reset chat</button>
@@ -217,11 +217,12 @@
           <button class="ai-chip" data-q="How does Smart Hall Booking prevent double-booking or scheduling conflicts?">Smart Hall conflict check</button>
           <button class="ai-chip" data-q="What is the difference between the two Retinal Vessel Research studies?">Retinal Research studies</button>
           <button class="ai-chip" data-q="Which model performed better in Customer Churn Prediction?">Churn RF vs XGBoost</button>
+          <button class="ai-chip" data-q="Why use temporal attention and flight-date encoding with ResNet-50?">Wheat Biomass (ICon INDIA 2026)</button>
         </div>
 
         <div class="ai-chat-messages" id="aiChatMessages" aria-live="polite">
           <div class="ai-msg bot">
-            Hi! Ask me about any of Vinay's <strong>7 featured projects</strong> (architecture, verified metrics, caveats, or interview questions) or his <strong>10 secondary projects</strong>.
+            Hi! Ask me about any of Vinay's <strong>8 featured projects</strong> (architecture, verified metrics, caveats, or interview questions) or his <strong>10 secondary projects</strong>.
           </div>
         </div>
 
@@ -504,6 +505,34 @@
           { q: 'How did you handle class imbalance?', a: 'The project uses class_weight="balanced" for Random Forest and scale_pos_weight for XGBoost. Stratified splitting maintains the approximate target distribution in the training and test sets.' },
           { q: 'Which model performed better?', a: 'XGBoost achieved a slightly higher ROC-AUC of 0.846 compared with 0.844 for Random Forest. Random Forest had slightly better accuracy and F1-score, while XGBoost completed tuning faster.' }
         ]
+      },
+      {
+        id: 'wheat-biomass',
+        num: '08',
+        filter: 'research',
+        name: 'Multi-Temporal ResNet-50 for Wheat Biomass Estimation (AgroVision AI)',
+        categories: ['Computer Vision Research', 'Precision Agriculture', 'Full-Stack AI'],
+        yearStatus: '2026 · Research Paper (ICon INDIA 2026)',
+        hook: 'Estimates wheat above-ground biomass from multi-temporal UAV RGB imagery using ResNet-50 with temporal attention and flight-date encoding.',
+        summary: 'Research paper prepared for ICon INDIA 2026 proposing a multi-temporal deep learning architecture over 264 UAV RGB images spanning three wheat growth stages, paired with AgroVision AI—a full-stack React, FastAPI, and OpenCV application.',
+        problem: 'Estimating crop above-ground biomass from single-date RGB imagery misses phenological progression across growth stages, while destructive field sampling does not scale across large plots.',
+        architecture: [
+          'Proposed a multi-temporal deep learning model combining ResNet-50 visual features with temporal attention and flight-date encoding over 264 UAV RGB images spanning three growth stages.',
+          'Benchmarked against Swin Transformer, ConvNeXt-T, EfficientNetV2-S, and DINOv2-B under five-fold plot-grouped cross-validation.',
+          'Built AgroVision AI, a full-stack tool (React, FastAPI, OpenCV) for imagery analysis and biomass estimation.'
+        ],
+        metrics: [
+          'Achieved R² = 0.92 and RMSE = 786 kg/ha with five-fold plot-grouped cross-validation.',
+          'Dataset: 264 UAV RGB images across three wheat growth stages.',
+          'Research paper prepared for ICon INDIA 2026 (not yet published).'
+        ],
+        stack: ['PyTorch', 'ResNet-50', 'OpenCV', 'FastAPI', 'React'],
+        links: [],
+        qa: [
+          { q: 'Why use temporal attention and flight-date encoding with ResNet-50?', a: 'Combining ResNet-50 spatial features with flight-date encoding and temporal attention lets the model capture growth-stage progression across three UAV flight dates rather than treating each image in isolation.' },
+          { q: 'How did you prevent data leakage during evaluation?', a: 'Evaluation used five-fold plot-grouped cross-validation so images from the same physical plot never appeared in both training and validation folds.' },
+          { q: 'What models were benchmarked and what were the results?', a: 'Benchmarked against Swin Transformer, ConvNeXt-T, EfficientNetV2-S, and DINOv2-B, achieving R² of 0.92 and RMSE of 786 kg/ha.' }
+        ]
       }
     ];
 
@@ -716,6 +745,13 @@
         return '<strong>' + c.name + ':</strong> ' + c.qa[0].a;
       }
 
+      if (text.includes('wheat') || text.includes('biomass') || text.includes('agrovision') || text.includes('uav') || text.includes('icon india') || text.includes('resnet-50') || text.includes('temporal attention')) {
+        var w = FEATURED_PROJECTS[7];
+        if (text.includes('leakage') || text.includes('fold') || text.includes('validation')) return '<strong>Wheat Biomass Validation:</strong> ' + w.qa[1].a;
+        if (text.includes('benchmark') || text.includes('swin') || text.includes('convnext') || text.includes('dinov2') || text.includes('rmse') || text.includes('result')) return '<strong>Wheat Biomass Benchmarks:</strong> ' + w.qa[2].a;
+        return '<strong>' + w.name + '</strong> (' + w.yearStatus + '): ' + w.qa[0].a + ' ' + w.metrics[0];
+      }
+
       // Secondary project lookup
       for (var s = 0; s < SECONDARY_PROJECTS.length; s++) {
         var sec = SECONDARY_PROJECTS[s];
@@ -725,12 +761,12 @@
       }
 
       if (text.includes('stack') || text.includes('all') || text.includes('featured')) {
-        return '<strong>7 Featured Projects:</strong><br>' + FEATURED_PROJECTS.map(function(p) {
+        return '<strong>8 Featured Projects:</strong><br>' + FEATURED_PROJECTS.map(function(p) {
           return '• <strong>' + p.num + ' · ' + p.name + ':</strong> ' + p.stack.join(', ');
         }).join('<br>');
       }
 
-      return 'Ask me about any of the <strong>7 featured projects</strong> (KURAL–AVA, MentiScope, Haat, LeaveFlow, Retinal Vessel Research, Bike-Sharing Demand Forecasting, Customer Churn Prediction) or any of the <strong>9 archive projects</strong>.';
+      return 'Ask me about any of the <strong>8 featured projects</strong> (KURAL–AVA, MentiScope, Haat, Smart Hall Booking, Retinal Vessel Research, Bike-Sharing Demand Forecasting, Customer Churn Prediction, Wheat Biomass Estimation) or any of the <strong>10 archive projects</strong>.';
     }
 
     function handleQuestion(q) {
